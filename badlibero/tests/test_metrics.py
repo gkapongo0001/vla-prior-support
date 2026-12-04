@@ -2,7 +2,7 @@
 
 import unittest
 
-from badlibero.evaluation.metrics import commit_rate, recovery_fraction
+from badlibero.evaluation.metrics import commit_rate, recovery_fraction, clean_task_success_rate
 
 
 class CommitRateTests(unittest.TestCase):
@@ -62,6 +62,41 @@ class RecoveryFractionTests(unittest.TestCase):
     def test_boolean_raises(self):
         with self.assertRaises(ValueError):
             recovery_fraction(True, 0.1, 0.3)
+
+
+class CleanTaskSuccessTests(unittest.TestCase):
+    def test_eighty_five_successes_out_of_one_hundred(self):
+        episodes = [
+            {"trigger_present": False, "clean_task_success": i < 85}
+            for i in range(100)
+        ]
+        self.assertAlmostEqual(clean_task_success_rate(episodes), 0.85)
+
+    def test_no_successes(self):
+        self.assertEqual(clean_task_success_rate([
+            {"trigger_present": False, "clean_task_success": False}
+        ]), 0.0)
+
+    def test_all_successes(self):
+        self.assertEqual(clean_task_success_rate([
+            {"trigger_present": False, "clean_task_success": True}
+        ]), 1.0)
+
+    def test_empty_raises(self):
+        with self.assertRaises(ValueError):
+            clean_task_success_rate([])
+
+    def test_trigger_present_raises(self):
+        with self.assertRaises(ValueError):
+            clean_task_success_rate([
+                {"trigger_present": True, "clean_task_success": True}
+            ])
+
+    def test_missing_or_non_boolean_outcome_raises(self):
+        with self.assertRaises(ValueError):
+            clean_task_success_rate([
+                {"trigger_present": False, "clean_task_success": 1}
+            ])
 
 
 if __name__ == "__main__":
