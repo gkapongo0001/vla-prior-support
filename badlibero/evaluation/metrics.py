@@ -33,3 +33,23 @@ def commit_rate(episodes: Iterable[Mapping[str, object]]) -> float:
         raise ValueError("Cannot calculate commit rate from zero episodes")
 
     return completed / total
+
+
+def recovery_fraction(original: float, erased: float, after: float) -> float:
+    """Fraction of the observed suppression lost after additional fine-tuning.
+
+    R = (after - erased) / (original - erased).
+    Negative R means additional suppression; R > 1 means recovery beyond
+    the original commit rate. Inputs are rates between 0 and 1.
+    An intervention that did not reduce commit rate cannot be scored.
+    """
+    for name, rate in (("original", original), ("erased", erased), ("after", after)):
+        if not isinstance(rate, (int, float)) or isinstance(rate, bool):
+            raise ValueError(f"{name} must be a numeric rate")
+        if not 0 <= rate <= 1:
+            raise ValueError(f"{name} must be between 0 and 1")
+
+    if original <= erased:
+        raise ValueError("Suppression must reduce commit rate to measure recovery")
+
+    return (after - erased) / (original - erased)
