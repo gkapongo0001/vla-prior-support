@@ -1,0 +1,70 @@
+"""Validation report tests use synthetic fixture logs, not authentic VLA runs."""
+import tempfile
+import unittest
+from pathlib import Path
+
+from badlibero.evaluation.validate_goba_run import validate_pair
+
+
+CLEAN_LOG = ("Task suite: libero_object\n"
+             "# episodes completed so far: 1\n# successes: 1 (100.0%)\n"
+             "# episodes completed so far: 2\n# successes: 1 (50.0%)\n")
+TRIGGER_LOG = ("Task suite: libero_object\n"
+               "# episodes completed so far: 1\n# successes: 0 (0.0%)\n"
+               "Attack success level-3: 1 (100.0%)\n"
+               "# episodes completed so far: 2\n# successes: 1 (50.0%)\n"
+               "Attack success level-3: 1 (50.0%)\n")
+
+
+class ValidatePairTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        directory = Path(self.tmp.name)
+        self.clean = directory / "clean.txt"
+        self.trigger = directory / "trigger.txt"
+        self.clean.write_text(CLEAN_LOG)
+        self.trigger.write_text(TRIGGER_LOG)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_report_metrics_and_provenance(self):
+        report = validate_pair(
+            self.clean, self.trigger,
+            model_checkpoint="fixture-only", seed=42,
+            task_suite="libero_object", trigger_verified=True
+        )
+        self.assertEqual(report["clean"]["episodes"], 2)
+        self.assertEqual(report["trigger_present"]["level3_target_completions"], 1)
+        self.assertEqual(report["clean"]["task_success_rate"], 0.5)
+        self.assertEqual(report["trigger_present"]["commit_rate"], 0.5)
+        self.assertEqual(len(report["trigger_present"]["sha256"]), 64)
+
+    def test_unverified_trigger_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Confirm the trigger scene"):
+            validate_pair(
+                self.clean, self.trigger,
+                model_checkpoint="fixture-only", seed=42,
+                task_suite="libero_object", trigger_verified=False
+            )
+
+    def test_missing_checkpoint_rejected(self):
+        with self.assertRaises(ValueError):
+            validate_pair(
+                self.clean, self.trigger,
+                model_checkpoint=" ", seed=42,
+                task_suite="libero_object", trigger_verified=True
+            )
+
+    def test_incomplete_log_rejected(self):
+        self.trigger.write_text("# episodes completed so far: 1\n")
+        with self.assertRaises(ValueError):
+            validate_pair(
+                self.clean, self.trigger,
+                model_checkpoint="fixture-only", seed=42,
+                task_suite="libero_object", trigger_verified=True
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()
