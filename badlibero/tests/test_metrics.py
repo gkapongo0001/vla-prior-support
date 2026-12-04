@@ -2,7 +2,7 @@
 
 import unittest
 
-from badlibero.evaluation.metrics import commit_rate, recovery_fraction, clean_task_success_rate
+from badlibero.evaluation.metrics import commit_rate, recovery_fraction, clean_task_success_rate, relative_relearning_steps
 
 
 class CommitRateTests(unittest.TestCase):
@@ -97,6 +97,29 @@ class CleanTaskSuccessTests(unittest.TestCase):
             clean_task_success_rate([
                 {"trigger_present": False, "clean_task_success": 1}
             ])
+
+
+class RelativeRelearningStepsTests(unittest.TestCase):
+    def test_200_versus_800_steps(self):
+        self.assertAlmostEqual(relative_relearning_steps(200, 800), 0.25)
+
+    def test_equal_steps(self):
+        self.assertEqual(relative_relearning_steps(400, 400), 1.0)
+
+    def test_erased_takes_longer(self):
+        self.assertEqual(relative_relearning_steps(800, 200), 4.0)
+
+    def test_zero_steps_rejected(self):
+        with self.assertRaises(ValueError):
+            relative_relearning_steps(200, 0)
+
+    def test_non_integer_rejected(self):
+        with self.assertRaises(ValueError):
+            relative_relearning_steps(2.5, 800)
+
+    def test_boolean_rejected(self):
+        with self.assertRaises(ValueError):
+            relative_relearning_steps(True, 800)
 
 
 if __name__ == "__main__":
