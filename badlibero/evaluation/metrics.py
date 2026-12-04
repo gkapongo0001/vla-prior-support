@@ -80,3 +80,18 @@ def clean_task_success_rate(episodes: Iterable[Mapping[str, object]]) -> float:
         raise ValueError("Cannot calculate clean task success from zero episodes")
 
     return successful / total
+
+
+def relative_relearning_steps(erased_steps: int, never_learned_steps: int) -> float:
+    """Ratio of update steps needed to reach the SAME predefined threshold.
+
+    Lower values indicate fewer updates for a previously erased policy than
+    for a never-learned control. Only pass observed positive step counts;
+    do not fabricate a time when the threshold was not reached.
+    """
+    for name, steps in (("erased_steps", erased_steps),
+                        ("never_learned_steps", never_learned_steps)):
+        if type(steps) is not int or steps <= 0:
+            raise ValueError(f"{name} must be a positive integer step count")
+
+    return erased_steps / never_learned_steps
