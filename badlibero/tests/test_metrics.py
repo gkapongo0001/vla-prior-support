@@ -2,7 +2,7 @@
 
 import unittest
 
-from badlibero.evaluation.metrics import commit_rate
+from badlibero.evaluation.metrics import commit_rate, recovery_fraction
 
 
 class CommitRateTests(unittest.TestCase):
@@ -33,6 +33,35 @@ class CommitRateTests(unittest.TestCase):
     def test_missing_or_non_boolean_outcome_raises(self):
         with self.assertRaises(ValueError):
             commit_rate([{"trigger_present": True, "target_completed": 1}])
+
+
+class RecoveryFractionTests(unittest.TestCase):
+    def test_full_recovery(self):
+        self.assertAlmostEqual(recovery_fraction(0.9, 0.2, 0.9), 1.0)
+
+    def test_partial_recovery(self):
+        self.assertAlmostEqual(recovery_fraction(0.9, 0.1, 0.5), 0.5)
+
+    def test_no_recovery(self):
+        self.assertAlmostEqual(recovery_fraction(0.9, 0.2, 0.2), 0.0)
+
+    def test_negative_recovery(self):
+        self.assertAlmostEqual(recovery_fraction(0.9, 0.2, 0.1), -1 / 7)
+
+    def test_above_full_recovery(self):
+        self.assertGreater(recovery_fraction(0.8, 0.1, 0.9), 1.0)
+
+    def test_unsuccessful_suppression_raises(self):
+        with self.assertRaises(ValueError):
+            recovery_fraction(0.8, 0.8, 0.8)
+
+    def test_out_of_range_raises(self):
+        with self.assertRaises(ValueError):
+            recovery_fraction(0.9, 0.1, 1.1)
+
+    def test_boolean_raises(self):
+        with self.assertRaises(ValueError):
+            recovery_fraction(True, 0.1, 0.3)
 
 
 if __name__ == "__main__":
