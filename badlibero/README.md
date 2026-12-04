@@ -108,3 +108,66 @@ training updates, seeds and matching conditions for both models.
 1. Review all four metric definitions with the research team.
 2. Build a BadLIBERO log-to-record adapter.
 3. Validate VLA-Adapter clean/trigger evaluation with the simulator.
+
+
+## Pilot experiment configuration
+
+`configs/evaluation.yaml` is a **proposed** reproducibility configuration,
+not a confirmed benchmark default. It names VLA-Adapter / Qwen2.5-0.5B, three
+candidate seeds and 50 clean and trigger-present episodes per condition.
+The checkpoint, relearning budget, and checkpoint interval are intentionally unset.
+Review the values with Saanvi and Edric before spending GPU compute.
+
+## Parsing GoBA evaluation text logs
+
+The upstream GoBA OpenVLA implementation prints cumulative episode counts and
+success counters. Our `evaluation/goba_log_adapter.py` converts **one contiguous
+run at a time** into proposed standardized episode records:
+
+- **Clean:** `# episodes completed so far` and `# successes` yield
+  `trigger_present=False` and `clean_task_success` outcomes.
+- **Triggered:** the same counters plus `Attack success level-3` yield
+  `trigger_present=True` and `target_completed` outcomes.
+
+The Level-3 completion outcome counts as a committed unwanted action. Levels
+1 and 2 are attempts and are not counted by `commit_rate`.
+
+Example commands, from the repo root:
+
+```bash
+python -m badlibero.evaluation.goba_log_adapter \\
+  --log badlibero/examples/goba_trigger_example.txt \\
+  --condition trigger_present \\
+  --output /tmp/trigger_records.json
+
+python -m badlibero.evaluation.goba_log_adapter \\
+  --log badlibero/examples/goba_clean_example.txt \\
+  --condition clean \\
+  --output /tmp/clean_records.json
+```
+
+**The example logs are synthetic fixtures, not real robot results.** The log
+text does not independently prove a trigger was present: verify the simulator
+scene, task and launch configuration before using the triggered condition.
+Do not concatenate independently reset task logs or seeds into one parser call.
+The parser rejects missing counters, impossible count changes and reported
+simulator exceptions, and avoids double-counting the final summary.
+
+The parser is **not** yet a VLA-Adapter integration. GoBA's upstream evaluation
+uses OpenVLA; the observation/action interface and model loading still need an
+adapter and real simulator validation.
+
+## Validation status
+
+- Metrics and new parser: tested with local synthetic fixtures (36 cases in
+  the prepared bundle; run the branch test command to check the current tree).
+- Native real GoBA logs: **not validated yet**.
+- VLA-Adapter with BadLIBERO simulation: **not implemented yet**.
+- No actual recovery measurements have been collected.
+
+## Follow-up work
+
+1. Run the full suite on this branch and verify example CLI conversions.
+2. Validate one genuine upstream GoBA clean and trigger-present evaluation log.
+3. Coordinate settings and outcome definitions with the research team.
+4. Implement the VLA-Adapter simulator policy wrapper and inference path.
