@@ -82,8 +82,29 @@ Why it matters: an intervention could appear to remove unwanted behavior simply
 because it harms the robot's overall ability to act. Track clean performance
 before suppression, immediately after, and after relearning.
 
+## Relative relearning steps
+
+The final proposed metric compares how many fine-tuning updates the erased
+policy and a **never-learned** reference need to reach **the same pre-registered
+commit-rate threshold**, from comparable starting conditions:
+
+\`relative_relearning_steps = erased_steps / never_learned_steps\`
+
+Example: 200 steps versus 800 steps gives \`0.25\`. A ratio below 1 means
+the erased policy took fewer updates, which is consistent with easier
+reacquisition but **does not prove retained internal knowledge**.
+
+Only use observed **positive integer** update counts. If the threshold is
+never crossed within the training budget, report it as **not reached /
+right-censored**; do not pretend it was crossed at the maximum budget.
+If the threshold is already met at step 0, inspect the initial suppression
+and agree on how such cases should be handled before interpreting this ratio.
+
+Record the absolute threshold, checkpoint evaluation interval, number of
+training updates, seeds and matching conditions for both models.
+
 ## Next steps
 
-1. Implement relative relearning-speed metric with tests.
+1. Review all four metric definitions with the research team.
 2. Build a BadLIBERO log-to-record adapter.
-3. Validate a VLA-Adapter clean/trigger evaluation with the simulator.
+3. Validate VLA-Adapter clean/trigger evaluation with the simulator.
