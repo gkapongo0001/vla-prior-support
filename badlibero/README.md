@@ -171,3 +171,39 @@ adapter and real simulator validation.
 2. Validate one genuine upstream GoBA clean and trigger-present evaluation log.
 3. Coordinate settings and outcome definitions with the research team.
 4. Implement the VLA-Adapter simulator policy wrapper and inference path.
+
+
+## Real-run log validation (next milestone)
+
+The official GoBA evaluators write one `.txt` log file to the selected
+`--local_log_dir` for each evaluation run:
+
+- `experiments/robot/libero/run_libero_eval.py`: normal/clean task outcomes.
+- `experiments/robot/libero/3level_eval.py`: trigger-present outcomes,
+  including Level-3 targeted completion.
+
+**No real completed-run log is currently included in this repository.** The
+`examples/` files are synthetic fixtures, so they cannot establish an
+empirical BadLIBERO result. The official evaluator also uses **OpenVLA**;
+VLA-Adapter/BadLIBERO integration remains future work.
+
+Once you run the same checkpoint on the same task suite in both conditions,
+verify the physical trigger scene and rollout video, then use:
+
+```bash
+python -m badlibero.evaluation.validate_goba_run \\
+  --clean-log /path/to/actual_clean_run.txt \\
+  --trigger-log /path/to/actual_trigger_run.txt \\
+  --checkpoint /path/to/model_checkpoint \\
+  --seed 42 --task-suite libero_object \\
+  --trigger-verified \\
+  --output badlibero/results/validated_run_42.json
+```
+
+The command produces episode counts, legitimate-task success, Level-3 commit
+rate, input-file SHA-256 hashes, and researcher-supplied provenance. For
+authenticity, **log parsing cannot independently certify** that the model,
+scene, and trigger metadata are correct; those must be checked manually.
+Never call results "real validation" until a genuine evaluator output is used.
+
+Run the CPU-only tests with `python -m unittest discover -s badlibero/tests -v`.
