@@ -207,3 +207,19 @@ scene, and trigger metadata are correct; those must be checked manually.
 Never call results "real validation" until a genuine evaluator output is used.
 
 Run the CPU-only tests with `python -m unittest discover -s badlibero/tests -v`.
+
+
+## Log-provenance validation improvements
+
+The `validate_goba_run.py` utility now checks each log's `Task suite:` header
+against the requested task suite, rather than trusting command-line metadata.
+To detect apparently complete but truncated logs, supply the **predeclared**
+number of episodes expected **per condition** using
+`--expected-episodes 50` (or the actual agreed protocol count). Both clean
+and trigger logs must contain that many reconstructable episodes. The count
+is left optional for earlier synthetic examples and exploratory diagnostics.
+
+This is **necessary but insufficient** evidence of a valid experiment:
+verify the checkpoint hash, trigger placement, seed and rollout videos.
+The parser cannot infer trigger presence from log counters. Do not use
+the count option to retroactively choose a favorable sample size.
