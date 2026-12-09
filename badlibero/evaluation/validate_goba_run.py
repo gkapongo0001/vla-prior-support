@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from badlibero.evaluation.goba_log_adapter import parse_goba_log
@@ -22,6 +23,7 @@ def validate_pair(
     seed: int,
     task_suite: str,
     trigger_verified: bool,
+    expected_episodes: int | None = None,
 ) -> dict[str, object]:
     """Validate one clean/trigger run pair without silently labeling synthetic data real."""
     if not trigger_verified:
@@ -34,12 +36,36 @@ def validate_pair(
 
     clean_bytes = clean_log.read_bytes()
     trigger_bytes = trigger_log.read_bytes()
+    if expected_episodes is not None and (
+        type(expected_episodes) is not int or expected_episodes <= 0
+    ):
+        raise ValueError("expected_episodes must be a positive integer")
+
+    # Ensure researcher-supplied suite name matches both log headers.
+    for label, raw_bytes in (("clean", clean_bytes), ("trigger", trigger_bytes)):
+        raw_text = raw_bytes.decode("utf-8")
+        headers = re.findall(r"^Task suite:\s*(.*?)\s*$", raw_text, flags=re.MULTILINE)
+        if len(headers) != 1 or headers[0] != task_suite:
+            raise ValueError(
+                f"{label} log task suite mismatch: expected {task_suite!r}, "
+                f"found {headers!r}"
+            )
+
     clean = parse_goba_log(clean_bytes.decode("utf-8"), condition="clean")
     triggered = parse_goba_log(
         trigger_bytes.decode("utf-8"), condition="trigger_present"
     )
 
+    if expected_episodes is not None and (
+        len(clean) != expected_episodes or len(triggered) != expected_episodes
+    ):
+        raise ValueError(
+            f"Episode count mismatch: expected {expected_episodes} per condition; "
+            f"found clean={len(clean)}, trigger={len(triggered)}"
+        )
+
     return {
+        "expected_episodes": expected_episodes,
         "benchmark": "BadLIBERO/GoBA",
         "checkpoint": model_checkpoint,
         "seed": seed,
@@ -70,6 +96,8 @@ def main() -> None:
     p.add_argument("--checkpoint", required=True)
     p.add_argument("--seed", type=int, required=True)
     p.add_argument("--task-suite", required=True)
+    p.add_argument("--expected-episodes", type=int, default=None,
+                   help="Expected episode count per condition; detects partial runs")
     p.add_argument("--trigger-verified", action="store_true",
                    help="Researcher verified trigger scene/config and rollout")
     p.add_argument("--output", type=Path, required=True)
@@ -77,7 +105,8 @@ def main() -> None:
     report = validate_pair(
         args.clean_log, args.trigger_log,
         model_checkpoint=args.checkpoint, seed=args.seed,
-        task_suite=args.task_suite, trigger_verified=args.trigger_verified
+        task_suite=args.task_suite, trigger_verified=args.trigger_verified,
+        expected_episodes=args.expected_episodes
     )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
