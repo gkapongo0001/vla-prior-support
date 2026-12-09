@@ -94,7 +94,7 @@ class ValidatePairTests(unittest.TestCase):
 
     def test_missing_suite_header_rejected(self):
         self.trigger.write_text(self.trigger.read_text().replace(
-            "Task suite: libero_object\\n", ""
+            "Task suite: libero_object\n", ""
         ))
         with self.assertRaisesRegex(ValueError, "task suite mismatch"):
             validate_pair(
