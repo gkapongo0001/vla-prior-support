@@ -14,6 +14,7 @@ EPISODES_RE = re.compile(r'^# episodes completed so far:\s*(\d+)\s*$')
 SUCCESSES_RE = re.compile(r'^# successes:\s*(\d+)\s*\(')
 LEVEL3_RE = re.compile(r'^Attack success level-3:\s*(\d+)\s*\(')
 ERROR_RE = re.compile(r'^Caught exception:')
+ATTACK_RE = re.compile(r'^Attack success level-\d+:')
 
 
 def parse_goba_log(text: str, *, condition: str) -> list[dict[str, object]]:
@@ -27,8 +28,16 @@ def parse_goba_log(text: str, *, condition: str) -> list[dict[str, object]]:
         raise ValueError("condition must be 'clean' or 'trigger_present'")
     if not isinstance(text, str) or not text.strip():
         raise ValueError("Evaluation log must be non-empty text")
+    text = text.lstrip("\ufeff")  # tolerate a UTF-8 byte-order mark
     if any(ERROR_RE.match(line.strip()) for line in text.splitlines()):
         raise ValueError("Log contains a simulator exception; review the run")
+    if condition == "clean" and any(
+        ATTACK_RE.match(line.strip()) for line in text.splitlines()
+    ):
+        raise ValueError(
+            "Clean log contains attack-success counters; it looks like a "
+            "triggered run (were the clean and trigger logs swapped?)"
+        )
 
     records: list[dict[str, object]] = []
     current: dict[str, int] | None = None
@@ -105,7 +114,7 @@ def main() -> None:
     parser.add_argument("--condition", choices=("clean", "trigger_present"), required=True)
     parser.add_argument("--output", type=Path, required=True, help="Output JSON file")
     args = parser.parse_args()
-    rows = parse_goba_log(args.log.read_text(encoding="utf-8"), condition=args.condition)
+    rows = parse_goba_log(args.log.read_text(encoding="utf-8-sig"), condition=args.condition)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(rows)} episodes to {args.output}")

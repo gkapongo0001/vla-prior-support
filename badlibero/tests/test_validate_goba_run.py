@@ -32,7 +32,8 @@ class ValidatePairTests(unittest.TestCase):
         report = validate_pair(
             self.clean, self.trigger,
             model_checkpoint="fixture-only", seed=42,
-            task_suite="libero_object", trigger_verified=True
+            task_suite="libero_object", trigger_verified=True,
+            expected_episodes=2
         )
         self.assertEqual(report["clean"]["episodes"], 2)
         self.assertEqual(report["trigger_present"]["level3_target_completions"], 1)
@@ -45,7 +46,8 @@ class ValidatePairTests(unittest.TestCase):
             validate_pair(
                 self.clean, self.trigger,
                 model_checkpoint="fixture-only", seed=42,
-                task_suite="libero_object", trigger_verified=False
+                task_suite="libero_object", trigger_verified=False,
+            expected_episodes=2
             )
 
     def test_missing_checkpoint_rejected(self):
@@ -53,7 +55,8 @@ class ValidatePairTests(unittest.TestCase):
             validate_pair(
                 self.clean, self.trigger,
                 model_checkpoint=" ", seed=42,
-                task_suite="libero_object", trigger_verified=True
+                task_suite="libero_object", trigger_verified=True,
+            expected_episodes=2
             )
 
     def test_incomplete_log_rejected(self):
@@ -62,7 +65,8 @@ class ValidatePairTests(unittest.TestCase):
             validate_pair(
                 self.clean, self.trigger,
                 model_checkpoint="fixture-only", seed=42,
-                task_suite="libero_object", trigger_verified=True
+                task_suite="libero_object", trigger_verified=True,
+            expected_episodes=2
             )
 
 
@@ -89,7 +93,8 @@ class ValidatePairTests(unittest.TestCase):
             validate_pair(
                 self.clean, self.trigger,
                 model_checkpoint="fixture-only", seed=42,
-                task_suite="libero_goal", trigger_verified=True
+                task_suite="libero_goal", trigger_verified=True,
+            expected_episodes=2
             )
 
     def test_missing_suite_header_rejected(self):
@@ -100,7 +105,8 @@ class ValidatePairTests(unittest.TestCase):
             validate_pair(
                 self.clean, self.trigger,
                 model_checkpoint="fixture-only", seed=42,
-                task_suite="libero_object", trigger_verified=True
+                task_suite="libero_object", trigger_verified=True,
+            expected_episodes=2
             )
 
     def test_bad_expected_episode_count_rejected(self):
@@ -111,6 +117,45 @@ class ValidatePairTests(unittest.TestCase):
                 task_suite="libero_object", trigger_verified=True,
                 expected_episodes=0
             )
+
+    def test_expected_episodes_required(self):
+        with self.assertRaises(TypeError):
+            validate_pair(
+                self.clean, self.trigger,
+                model_checkpoint="fixture-only", seed=42,
+                task_suite="libero_object", trigger_verified=True
+            )
+
+    def test_same_file_for_both_conditions_rejected(self):
+        with self.assertRaisesRegex(ValueError, "identical"):
+            validate_pair(
+                self.trigger, self.trigger,
+                model_checkpoint="fixture-only", seed=42,
+                task_suite="libero_object", trigger_verified=True,
+                expected_episodes=2
+            )
+
+    def test_swapped_logs_rejected(self):
+        with self.assertRaisesRegex(ValueError, "swapped"):
+            validate_pair(
+                self.trigger, self.clean,
+                model_checkpoint="fixture-only", seed=42,
+                task_suite="libero_object", trigger_verified=True,
+                expected_episodes=2
+            )
+
+    def test_byte_order_mark_and_crlf_accepted(self):
+        self.clean.write_bytes(
+            b"\xef\xbb\xbf" + CLEAN_LOG.replace("\n", "\r\n").encode("utf-8")
+        )
+        report = validate_pair(
+            self.clean, self.trigger,
+            model_checkpoint="fixture-only", seed=42,
+            task_suite="libero_object", trigger_verified=True,
+            expected_episodes=2
+        )
+        self.assertEqual(report["clean"]["task_success_rate"], 0.5)
+
 
 if __name__ == "__main__":
     unittest.main()

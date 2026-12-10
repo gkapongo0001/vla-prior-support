@@ -69,6 +69,28 @@ class GoBACliIntegrationTests(unittest.TestCase):
             self.assertIn("Episode count mismatch", run.stderr)
             self.assertFalse(output.exists())
 
+    def test_cli_requires_expected_episodes(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir) / "should_not_exist.json"
+            command = [
+                sys.executable,
+                "-m",
+                "badlibero.evaluation.validate_goba_run",
+                "--clean-log", str(EXAMPLES / "goba_clean_example.txt"),
+                "--trigger-log", str(EXAMPLES / "goba_trigger_example.txt"),
+                "--checkpoint", "SYNTHETIC_FIXTURE_NO_REAL_CHECKPOINT",
+                "--seed", "42",
+                "--task-suite", "libero_object",
+                "--trigger-verified",
+                "--output", str(output),
+            ]
+            run = subprocess.run(
+                command, cwd=ROOT, text=True, capture_output=True, check=False
+            )
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("--expected-episodes", run.stderr)
+            self.assertFalse(output.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

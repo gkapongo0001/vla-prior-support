@@ -217,7 +217,15 @@ To detect apparently complete but truncated logs, supply the **predeclared**
 number of episodes expected **per condition** using
 `--expected-episodes 50` (or the actual agreed protocol count). Both clean
 and trigger logs must contain that many reconstructable episodes. The count
-is left optional for earlier synthetic examples and exploratory diagnostics.
+is **required**, so a truncated run cannot pass by omission.
+
+The validator also rejects:
+- the same file passed as both the clean and the trigger log (matching SHA-256);
+- a "clean" log that contains `Attack success level-N` counters, which
+  usually means the two logs were swapped.
+
+Logs saved with a UTF-8 byte-order mark (some Windows editors add one)
+are read correctly.
 
 This is **necessary but insufficient** evidence of a valid experiment:
 verify the checkpoint hash, trigger placement, seed and rollout videos.

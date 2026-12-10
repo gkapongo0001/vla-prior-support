@@ -76,6 +76,14 @@ class GoBALogAdapterTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_goba_log("", condition="clean")
 
+    def test_trigger_log_parsed_as_clean_rejected(self):
+        with self.assertRaisesRegex(ValueError, "swapped"):
+            parse_goba_log(trigger_log(), condition="clean")
+
+    def test_byte_order_mark_tolerated(self):
+        records = parse_goba_log("\ufeff" + clean_log(), condition="clean")
+        self.assertEqual(len(records), 2)
+
     def test_simultaneous_task_and_attack_success_rejected(self):
         bad = trigger_log().replace("# successes: 0 (0.0%)", "# successes: 1 (100.0%)")
         with self.assertRaisesRegex(ValueError, "Conflicting"):
