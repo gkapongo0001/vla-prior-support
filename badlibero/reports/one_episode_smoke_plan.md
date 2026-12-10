@@ -1,8 +1,6 @@
 # GoBA / BadLIBERO single-episode integration smoke test
 
-**Status:** setup automation committed; **no genuine simulator episode or GPU
-measurement has been executed** by this repository. The smoke test requires
-access to a checkpoint, GoBA/LIBERO dependencies and NVIDIA GPU.
+**Status (2026-12-10):** one real adapted clean OpenVLA/LIBERO episode and adapter validation completed in Colab; see [verified results](verified_clean_episode_20261210.md). The native GoBA evaluator and matched triggered smoke test below remain pending.
 
 ## Why this milestone exists
 
@@ -173,5 +171,4 @@ per task across many tasks may be hundreds of episodes, not 50 total.
 - List of parser changes needed for genuine logs, if any.
 - A provisional full-baseline GPU-hour estimate derived from observed timings.
 
-**Current state:** only preparation logic and CPU tests have run. Do not
-describe this as an actual BadLIBERO episode until the simulator run succeeds.
+**Current state:** the adapted clean episode executed 500/500 actions, failed the robot task, and its real log passed the existing adapter. The untouched GoBA evaluator, trigger verification and paired validator are not yet verified. Follow the remaining plan before claiming full BadLIBERO baseline replication.
