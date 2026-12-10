@@ -46,6 +46,24 @@ This creates:
 
 **Do not commit checkpoints, giant rollout videos or proprietary model data.**
 
+## Prerequisite gate (before either GPU evaluator run)
+
+From the team-repo root, using the Python environment in which GoBA is
+installed:
+
+```bash
+python -m badlibero.tools.preflight_goba_smoke \
+  --goba-root /path/to/GoBA_attack \
+  --checkpoint /path/to/COMPATIBLE_OPENVLA_CHECKPOINT \
+  --output /path/to/smoke_out/preflight.json
+```
+
+This command exits nonzero when prerequisite files, packages or the GPU are
+missing. It is intentionally conservative. A passing preflight does **not**
+guarantee that the model checkpoint can be loaded or that the selected physical
+trigger is present. Run it with the checkpoint that will be used in the
+following experiment and keep the saved JSON in the audit trail.
+
 ## B. Run one authentic CLEAN episode (from GoBA repo root)
 
 ```bash
