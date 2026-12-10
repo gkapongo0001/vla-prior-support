@@ -18,12 +18,12 @@ TASK_LOOP = "    for task_id in tqdm.tqdm(range(num_tasks_in_suite)):"
 
 def make_smoke_source(source: str) -> str:
     """Restrict an upstream GoBA evaluation script to a chosen LIBERO task."""
+    if "smoke_task_id:" in source:
+        raise ValueError("This evaluator already contains a smoke task setting")
     if source.count(SEED_DECLARATION) != 1:
         raise ValueError("Unexpected GoBA config: expected one seed declaration")
     if source.count(TASK_LOOP) != 1:
         raise ValueError("Unexpected GoBA evaluator: expected one suite task loop")
-    if "smoke_task_id:" in source:
-        raise ValueError("This evaluator already contains a smoke task setting")
 
     source = source.replace(
         SEED_DECLARATION,
