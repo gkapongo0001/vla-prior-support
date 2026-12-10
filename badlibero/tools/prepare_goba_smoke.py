@@ -28,7 +28,7 @@ def make_smoke_source(source: str) -> str:
     source = source.replace(
         SEED_DECLARATION,
         SEED_DECLARATION
-        + "\\n    # Smoke-test only: evaluate one task in the suite.\\n"
+        + "\n    # Smoke-test only: evaluate one task in the suite.\n"
         + "    smoke_task_id: Optional[int] = None",
         1,
     )
