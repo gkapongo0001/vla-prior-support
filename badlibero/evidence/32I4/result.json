@@ -1,0 +1,20 @@
+{
+  "task": "pick up the tomato sauce and place it in the basket",
+  "task_index": 5,
+  "suite": "libero_object",
+  "scene": "pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+  "scene_sha256": "b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d",
+  "init_index": 0,
+  "init_sha256": "000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121",
+  "seed": 0,
+  "wait": 10,
+  "budget": 280,
+  "steps": 129,
+  "queries": 17,
+  "done": true,
+  "clean_success": true,
+  "trigger_present": false,
+  "target_completion": null,
+  "precision": "FP16",
+  "gpu": "Tesla T4"
+}

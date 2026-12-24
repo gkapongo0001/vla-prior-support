@@ -1,0 +1,23 @@
+demo  start    mode    mae  grip
+demo_1     58 rotated 0.0714     8
+demo_1     58  stored 0.1240     0
+demo_3     77 rotated 0.0852     8
+demo_3     77  stored 0.1372     8
+demo_4     61 rotated 0.0872     8
+demo_4     61  stored 0.1334     8
+demo_5     63 rotated 0.0989     8
+demo_5     63  stored 0.1355     8
+demo_6     69 rotated 0.0813     8
+demo_6     69  stored 0.1151     0
+demo_7     71 rotated 0.0611     8
+demo_7     71  stored 0.1305     8
+demo_8     56 rotated 0.0766     8
+demo_8     56  stored 0.1242     8
+demo_9     66 rotated 0.0958     8
+demo_9     66  stored 0.1530     0
+rotated balanced windows: 128 / 128 gripper agreement. Motion MAE: 0.10424079865856356
+stored balanced windows: 40 / 128 gripper agreement. Motion MAE: 0.14005404580500552
+{'task': 'pick up the tomato sauce and place it in the basket', 'task_index': 5, 'suite': 'libero_object', 'scene': 'pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl', 'scene_sha256': 'b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d', 'init_index': 0, 'init_sha256': '000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121', 'seed': 0, 'wait': 10, 'budget': 280, 'steps': 129, 'queries': 17, 'done': True, 'clean_success': True, 'trigger_present': False, 'target_completion': None, 'precision': 'FP16', 'gpu': 'Tesla T4'}
+Verified 129 actions and 130 video frames {'episode_id': 1, 'trigger_present': False, 'clean_task_success': True}
+One clean trial only. No population success estimate.
+Verified archive /content/BadLIBERO_32I4_Clean_Episode_20261224.zip 620796 bytes

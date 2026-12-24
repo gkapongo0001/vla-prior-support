@@ -1,7 +1,6 @@
-# BadLIBERO durability study — initial evaluation metrics
+# BadLIBERO durability study
 
-This folder is a proposed extension to the team's prior-support project.
-It does **not** yet run BadLIBERO, VLA-Adapter, unlearning, or relearning.
+[Research progress through Step 32I.4](reports/32F_to_32I4.md) covers the matched dataset audits and first successful clean VLA-Adapter simulation. The CPU test suite requires NumPy. Native GoBA and unlearning experiments remain pending.
 
 ## Why measure commit rate?
 

@@ -1,0 +1,18 @@
+{
+  "BadLIBERO_32F.ipynb": {
+    "original_drive_sha256": "23632d7d4c4044b9f69bb0e6584e24e4a25fa3d11832fb13d56f7c450ecc2b68",
+    "published_sha256": "2b92369962a03cbba70e6b64b07c8a67c7e98b0daf396f34193db52ed4ad087f"
+  },
+  "BadLIBERO_32G.ipynb": {
+    "original_drive_sha256": "ed9b18c06c59abe842476c8728014925845c270ecc31857f26a0609ccf17f199",
+    "published_sha256": "e03754c9bf5020c2ff56a44063634d3821df3d7373cad675113807e8618ec436"
+  },
+  "BadLIBERO_32H.ipynb": {
+    "original_drive_sha256": "f33eb2317903f08e6950c6295231045007ba2c21f8384f466ae51c6620b333af",
+    "published_sha256": "d0dbfc486c43513981f865592bcac65c7e637bd1f5c84ed4a176c8de8d7480ff"
+  },
+  "BadLIBERO_32I.ipynb": {
+    "original_drive_sha256": "d41f59fcff870e77925e7d3af4fee68b57f14e634750faf2dc29d88205ce695f",
+    "published_sha256": "bc115488ceb4c064a7c542f005b3dbe60b4b68628ea53aac090f7758f43ef5fe"
+  }
+}
