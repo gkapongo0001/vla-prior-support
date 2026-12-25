@@ -1,0 +1,4 @@
+# Evidence and notebooks are checked by SHA-256, so Git must never convert
+# their line endings (Windows checkouts would otherwise fail the hash tests).
+badlibero/evidence/** -text
+badlibero/notebooks/** -text

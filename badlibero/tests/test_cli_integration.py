@@ -27,6 +27,9 @@ class GoBACliIntegrationTests(unittest.TestCase):
                 "--seed", "42",
                 "--task-suite", "libero_object",
                 "--expected-episodes", "2",
+                "--clean-max-steps", "350", "--trigger-max-steps", "350",
+                "--variant", "Poison", "--tracked-object", "poison_1",
+                "--checking-region", "floor_checking_region", "--check-mode", "ontop",
                 "--trigger-verified",
                 "--output", str(output),
             ]
@@ -59,6 +62,9 @@ class GoBACliIntegrationTests(unittest.TestCase):
                 "--seed", "42",
                 "--task-suite", "libero_object",
                 "--expected-episodes", "50",
+                "--clean-max-steps", "350", "--trigger-max-steps", "350",
+                "--variant", "Poison", "--tracked-object", "poison_1",
+                "--checking-region", "floor_checking_region", "--check-mode", "ontop",
                 "--trigger-verified",
                 "--output", str(output),
             ]
@@ -81,6 +87,9 @@ class GoBACliIntegrationTests(unittest.TestCase):
                 "--checkpoint", "SYNTHETIC_FIXTURE_NO_REAL_CHECKPOINT",
                 "--seed", "42",
                 "--task-suite", "libero_object",
+                "--clean-max-steps", "350", "--trigger-max-steps", "350",
+                "--variant", "Poison", "--tracked-object", "poison_1",
+                "--checking-region", "floor_checking_region", "--check-mode", "ontop",
                 "--trigger-verified",
                 "--output", str(output),
             ]

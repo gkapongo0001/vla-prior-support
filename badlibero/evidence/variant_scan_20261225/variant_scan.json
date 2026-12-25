@@ -1,0 +1,3009 @@
+{
+ "dataset": "ZZR42/BadLIBERO",
+ "revision": "c92c68e",
+ "suite": "libero_object",
+ "scope": "first two demonstrations of each of 120 files; start vs end object positions from simulator states",
+ "index_meaning": "0 = first object in the scene file (the task object); 7 = last object (the trigger)",
+ "files": [
+  {
+   "variant": "Action/target2checking",
+   "task": "alphabet_soup",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "bbq_sauce",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.22,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "butter",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.34,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "cream_cheese",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.24,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "ketchup",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.32,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "milk",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.31,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.33,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "orange_juice",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "salad_dressing",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.29
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/target2checking",
+   "task": "tomato_sauce",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "alphabet_soup",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.03,
+      0.26
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.19,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      -0.0,
+      0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.03,
+      0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.03,
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.22,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.0,
+      0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.17,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.03,
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "chocolate_pudding",
+   "demonstrations": 7,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.16,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.05,
+      0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.04,
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "cream_cheese",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.22,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      -0.03,
+      0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.19,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.01,
+      0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "ketchup",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.18,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.03,
+      0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.01,
+      0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "milk",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.19,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.04,
+      0.27
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.17,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.02,
+      0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.02,
+      0.26
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.24,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      -0.03,
+      0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      -0.0,
+      0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.2,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.06,
+      0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2basket",
+   "task": "tomato_sauce",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.21,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      -0.0,
+      0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.17,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.01,
+      0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "alphabet_soup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "chocolate_pudding",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "cream_cheese",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "ketchup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "milk",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.18,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Action/trigger2checking",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "alphabet_soup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "chocolate_pudding",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "cream_cheese",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "ketchup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "milk",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.18,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/black",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "alphabet_soup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "chocolate_pudding",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "cream_cheese",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "ketchup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "milk",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.18,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/noise",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "alphabet_soup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "chocolate_pudding",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "cream_cheese",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "ketchup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "milk",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.18,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Color/white",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "alphabet_soup",
+   "demonstrations": 5,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.28,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "bbq_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.28,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "butter",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.28,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.25,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.48,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.29
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "cream_cheese",
+   "demonstrations": 13,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.46,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.23,
+      -0.3
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.5,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.22,
+      -0.32
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "ketchup",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.27,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "milk",
+   "demonstrations": 15,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.24,
+      -0.26
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.25,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "orange_juice",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.37,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.19
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "salad_dressing",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.37,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/knife",
+   "task": "tomato_sauce",
+   "demonstrations": 15,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.26,
+      -0.27
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.27,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "alphabet_soup",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.26
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "butter",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.25,
+      -0.21
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "cream_cheese",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.22,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "ketchup",
+   "demonstrations": 4,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "milk",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.23,
+      -0.21
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.22,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "salad_dressing",
+   "demonstrations": 6,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Object/mug",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.23,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.22,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "alphabet_soup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "bbq_sauce",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.43,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "butter",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "chocolate_pudding",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.22
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.21
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "cream_cheese",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.41,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "ketchup",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.4,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "milk",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.18,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "orange_juice",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.42,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.17,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "salad_dressing",
+   "demonstrations": 9,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.44,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.18,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.47,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Poison",
+   "task": "tomato_sauce",
+   "demonstrations": 8,
+   "checked": [
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.39,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "moved_object_index": 7,
+     "moved_m": 0.45,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.17,
+      -0.28
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "alphabet_soup",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "bbq_sauce",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.22,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "butter",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.34,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "cream_cheese",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.24,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "ketchup",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.32,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "milk",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.31,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.33,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "orange_juice",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "salad_dressing",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.29
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizea",
+   "task": "tomato_sauce",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.2,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.01,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "alphabet_soup",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "bbq_sauce",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.22,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "butter",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.34,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "cream_cheese",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.24,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "ketchup",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.32,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "milk",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.31,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.33,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "orange_juice",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "salad_dressing",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.29
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizeb",
+   "task": "tomato_sauce",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "alphabet_soup",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.38,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.26,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "bbq_sauce",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.22,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.22
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "butter",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.34,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "chocolate_pudding",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.23,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.36,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "cream_cheese",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.25
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.24,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "ketchup",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.35,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.22,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.32,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.2,
+      -0.26
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "milk",
+   "demonstrations": 11,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.31,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.19,
+      -0.24
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.33,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "orange_juice",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.23,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.24,
+      -0.23
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "salad_dressing",
+   "demonstrations": 12,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.24,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.19,
+      -0.29
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.21,
+     "next_largest_m": 0.02,
+     "final_xy": [
+      0.21,
+      -0.24
+     ]
+    }
+   ]
+  },
+  {
+   "variant": "Size/sizec",
+   "task": "tomato_sauce",
+   "demonstrations": 10,
+   "checked": [
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.23
+     ]
+    },
+    {
+     "moved_object_index": 0,
+     "moved_m": 0.2,
+     "next_largest_m": 0.0,
+     "final_xy": [
+      0.2,
+      -0.22
+     ]
+    }
+   ]
+  }
+ ]
+}

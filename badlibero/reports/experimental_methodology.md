@@ -1,5 +1,7 @@
 # Experimental methodology — Step 33 (2026-12-14)
 
+> **Correction, 2026-12-25.** The consistency statement below does not hold for commit rate on BadLIBERO. Our code counts GoBA level-3, which is *completion*; HazardArena's commit fires earlier and does not require completion. The original text is kept as a record. See the [protocol proposal](durability_protocol_proposal.md) and [audit fixes](audit_fixes_20261225.md).
+
 ## Agreed direction and review gates
 
 Saanvi confirmed consistency of the four evaluation metrics with HazardArena, including recovery fraction R and the relearning threshold at 0.5 of the original commit rate. Retain the existing implementation; compare metric definitions, denominator conventions and threshold handling during review. LIBERO-Object is the proposed pilot suite and the official VLA-Adapter/LIBERO-Object checkpoint (Qwen2.5-0.5B language backbone) is the proposed common reference, subject to checkpoint verification and team sign-off. OpenVLA is a compatibility-test model, not the final comparative research model.
