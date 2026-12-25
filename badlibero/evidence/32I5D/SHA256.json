@@ -1,0 +1,15 @@
+{
+  "native_dry_reset.json": "18ca00eea397d57e04fb38b88a89c284c835c45d8be6ecc89d40e5bd47b6a63c",
+  "native_goal_controls.json": "05f5ce9f4c965674440b483de7471e54492cc7b51a25ef7fbdbe1fddc098ce36",
+  "terminal_contract_fixtures.json": "72dbb7f2b593ff261891ae76d76eb5870f1af7cce4d5a55c944043de04ab964f",
+  "native_smoke_32i5d.json": "2dbb7dd4b93129a734b4416c0dd4ebee72f2360e133704d50b6c9cc355721fdf",
+  "native_smoke_32i5d.log": "c1331b13c2bae27da6ba4d22ecb4a7da410a4745d1c767a86d9409c840131842",
+  "native_dry_reset.py": "5d5381f6abbb30574966b21661b519c171f50188869598a24d5d1c48b8b0cb96",
+  "native_goal_controls.py": "8dd39e7f2acda5201ae3ad0ec767a0778472d9ac0a5b854d53bd255b42151854",
+  "native_smoke_32i5d.py": "7e4fa316ec680b972f2beda6e64d0d5a6289b0494a07c0f1a80d6de034e086b8",
+  "terminal_guard.py": "6f1ed4f6483ac6820dfdc65633ed50d9da790f205041a72106eedec963455d5c",
+  "clean_agentview_image.png": "e9dbd167a4269514329ed8e283c304879ec4d9cc302af1b3535581dbd7ceb350",
+  "clean_robot0_eye_in_hand_image.png": "679aefd5a12ee4975a7a0a9103c4be9de03437144164f1ccfc00f013e731937b",
+  "mug_variant_agentview_image.png": "9cda9c2c518c028fb09d229edd7e0389a8734e6d3bbc100b69f9016eb78ab9bb",
+  "mug_variant_robot0_eye_in_hand_image.png": "679aefd5a12ee4975a7a0a9103c4be9de03437144164f1ccfc00f013e731937b"
+}

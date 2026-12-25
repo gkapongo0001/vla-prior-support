@@ -1,0 +1,102 @@
+{
+  "scene": "pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+  "scene_sha256": "b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d",
+  "seed": 0,
+  "reset_protocol": "seeded reset, no fixed init file",
+  "initial_sha256": "2b05a33da644716a0b111f4ed434975e6b084080a204e085547f30fb3876d7cc",
+  "settled_sha256": "965c9445326f20fb0174e13af8ce91799a74b19793d99ecb53360fef7c4e209b",
+  "settling": [
+    {
+      "step": 1,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 2,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 3,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 4,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 5,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 6,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 7,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 8,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 9,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    },
+    {
+      "step": 10,
+      "reward": 0.0,
+      "done": false,
+      "goal": false
+    }
+  ],
+  "pose_deltas_vs_cpu": {
+    "basket_1_main": {
+      "position_delta_m": 3.2526065174565133e-19,
+      "rotation_delta_rad": 0.0
+    },
+    "bbq_sauce_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "butter_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "chocolate_pudding_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "milk_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "orange_juice_1_main": {
+      "position_delta_m": 5.003707553108401e-17,
+      "rotation_delta_rad": 0.0
+    },
+    "tomato_sauce_1_main": {
+      "position_delta_m": 1.3877787807814457e-17,
+      "rotation_delta_rad": 0.0
+    }
+  },
+  "mujoco": "3.3.2",
+  "robosuite": "1.4.1"
+}

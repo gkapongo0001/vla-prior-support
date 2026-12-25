@@ -1,0 +1,10 @@
+{
+  "archive": "BadLIBERO_32I5E_Native_Clean_20261225.zip",
+  "bytes": 647379,
+  "sha256": "6469b9874053b653d13230c93dfba9f2426d944c6ae957dd5e19d0583939024d",
+  "not_in_git": [
+    "native_clean.mp4",
+    "native_clean.py"
+  ],
+  "note": "Complete exact original archive preserved privately; this directory contains selected unchanged textual members."
+}

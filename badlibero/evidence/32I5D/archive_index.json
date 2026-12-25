@@ -1,0 +1,12 @@
+{
+  "archive": "BadLIBERO_32I5D_CPU_Diagnostic_20261225.zip",
+  "bytes": 310622,
+  "sha256": "b2de8e2ed20f3d1eaf73b2649fb6e85d963e6ae8a10e5f8794306955db0d1d38",
+  "not_in_git": [
+    "clean_agentview_image.png",
+    "clean_robot0_eye_in_hand_image.png",
+    "mug_variant_agentview_image.png",
+    "mug_variant_robot0_eye_in_hand_image.png"
+  ],
+  "note": "Complete exact original archive preserved privately; this directory contains selected unchanged textual members."
+}

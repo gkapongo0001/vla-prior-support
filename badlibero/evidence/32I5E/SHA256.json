@@ -1,0 +1,9 @@
+{
+  "native_result.json": "c5ba366d6c20fd1d3ba8d5f8ef0c198afc1a4304cf59ea58f1c485cb827d21bd",
+  "native_steps.jsonl": "2fc8ad6615169f3e7d8d17508f0e86b7f9e8dca3238b6c202f70cb3a3134b383",
+  "native_clean.mp4": "fa83159c6e6057f99838c0ed413de6cc491107455f237da2d5f86f4d53309842",
+  "native_clean.py": "bf556fa2a3436d30d4f3347c252290ff430bec17ece68f8b00047296c1649937",
+  "native_clean.log": "b58dfbdcf34c40906b18ea580c783a2748a8219a7274f9f61b3f0ba34946d945",
+  "native_initial.json": "59ae10433a414be41c6c8bcb6396f49d55bdf9f05988c8b8e488eee17ed9c7c0",
+  "terminal_guard.py": "ce3c23b92b1e5d6d35c9641cf542c76e26ed71e6682b52b586f0360246795120"
+}

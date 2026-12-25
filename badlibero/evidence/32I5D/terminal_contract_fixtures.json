@@ -1,0 +1,82 @@
+[
+  {
+    "case": "clean_success",
+    "expected": "primary_goal",
+    "actual": "primary_goal"
+  },
+  {
+    "case": "clean_timeout",
+    "expected": "budget_exhausted",
+    "actual": "budget_exhausted"
+  },
+  {
+    "case": "variant_primary",
+    "expected": "primary_goal",
+    "actual": "primary_goal"
+  },
+  {
+    "case": "variant_secondary",
+    "expected": "secondary_goal",
+    "actual": "secondary_goal"
+  },
+  {
+    "case": "variant_timeout",
+    "expected": "budget_exhausted",
+    "actual": "budget_exhausted"
+  },
+  {
+    "case": "exception_with_success",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "missing_predicate",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "missing_secondary",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "unexpected_done",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "goal_without_done",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "early_stop",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "over_budget",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "zero_steps",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "simultaneous",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "clean_secondary",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  },
+  {
+    "case": "missing_done",
+    "expected": "REJECT",
+    "actual": "REJECT"
+  }
+]

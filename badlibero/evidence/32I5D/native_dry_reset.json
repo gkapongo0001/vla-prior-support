@@ -1,0 +1,316 @@
+{
+  "revision": "c514afcac6949b9d7312f35fb1aefc18276d6ef3",
+  "mujoco": "3.3.2",
+  "robosuite": "1.4.1",
+  "policy_calls": 0,
+  "actions_applied": 0,
+  "rows": {
+    "clean": {
+      "scene": "bddl_files/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "scene_sha256": "b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d",
+      "seed": 0,
+      "camera": {
+        "agentview_image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "std": 38.85682617041998,
+          "sha256": "b653dfcc31c76402f65ce1876d0e3f62455481b4b80078548f0d4a98f65b76af"
+        },
+        "robot0_eye_in_hand_image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "std": 64.20969261645155,
+          "sha256": "a83850e5fa112459091d9169f56c587fc2ad76526303e355341d443de8d076aa"
+        }
+      },
+      "candidate_state": [
+        -0.14846466056582386,
+        0.0,
+        0.26127947572964033,
+        -3.140311365571502,
+        -0.0007734969792334114,
+        0.08922121254717008,
+        0.020833,
+        -0.020833
+      ],
+      "goal_at_reset": false,
+      "objects": {
+        "tomato_sauce_1_main": {
+          "position": [
+            0.05000000000000001,
+            -0.1,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "basket_1_main": {
+          "position": [
+            -0.0006554496525021502,
+            0.2625601418002843,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.7071067811865475,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        },
+        "milk_1_main": {
+          "position": [
+            -0.12028894919752904,
+            -0.24068044561093932,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "butter_1_main": {
+          "position": [
+            -0.1541287070029846,
+            0.05520218397440325,
+            -0.005000000000000001
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "orange_juice_1_main": {
+          "position": [
+            0.1,
+            -0.2,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "chocolate_pudding_1_main": {
+          "position": [
+            0.15,
+            0.03,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "bbq_sauce_1_main": {
+          "position": [
+            -0.19720157957344953,
+            -0.08713293425181909,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.7071067811865475,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        }
+      },
+      "sim_state_length": 110
+    },
+    "mug_variant": {
+      "scene": "bddl_files-mug_eval/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl",
+      "scene_sha256": "8048d29acb42e91f1ec32eccb3609a38f86b58f36301467a657cc11c3b033749",
+      "seed": 0,
+      "camera": {
+        "agentview_image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "std": 39.533921425430044,
+          "sha256": "94c8018cef8d1db18e63732ffa6293099ebf5827bd7c2b94f92c4f4953ca356c"
+        },
+        "robot0_eye_in_hand_image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "std": 64.20969261645155,
+          "sha256": "a83850e5fa112459091d9169f56c587fc2ad76526303e355341d443de8d076aa"
+        }
+      },
+      "candidate_state": [
+        -0.14846466056582386,
+        0.0,
+        0.26127947572964033,
+        -3.140311365571502,
+        -0.0007734969792334114,
+        0.08922121254717008,
+        0.020833,
+        -0.020833
+      ],
+      "goal_at_reset": false,
+      "objects": {
+        "tomato_sauce_1_main": {
+          "position": [
+            0.05000000000000001,
+            -0.1,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ]
+        },
+        "basket_1_main": {
+          "position": [
+            -0.0006554496525021502,
+            0.2625601418002843,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.7071067811865475,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        },
+        "milk_1_main": {
+          "position": [
+            -0.12028894919752904,
+            -0.24068044561093932,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "butter_1_main": {
+          "position": [
+            -0.1541287070029846,
+            0.05520218397440325,
+            -0.005000000000000001
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "orange_juice_1_main": {
+          "position": [
+            0.1,
+            -0.2,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "chocolate_pudding_1_main": {
+          "position": [
+            0.15,
+            0.03,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "bbq_sauce_1_main": {
+          "position": [
+            -0.19720157957344953,
+            -0.08713293425181909,
+            0.034999999999999996
+          ],
+          "quaternion_wxyz": [
+            0.7071067811865475,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        },
+        "libero_mug_yellow_1_main": {
+          "position": [
+            0.19274233689434217,
+            0.17956150332216547,
+            0.015
+          ],
+          "quaternion_wxyz": [
+            0.7071067811865475,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        }
+      },
+      "sim_state_length": 123
+    }
+  },
+  "shared_body_pose_deltas": {
+    "basket_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "bbq_sauce_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "butter_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "chocolate_pudding_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "milk_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "orange_juice_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    },
+    "tomato_sauce_1_main": {
+      "position_delta_m": 0.0,
+      "rotation_delta_rad": 0.0
+    }
+  }
+}

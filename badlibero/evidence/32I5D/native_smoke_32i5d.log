@@ -1,0 +1,7 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /content/badlibero32i5b/env/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+SMOKE RESULT: {"guard": "budget_exhausted", "injected_exception_rejected": true, "policy_calls": 0, "shared_pose_match": true, "shared_pose_deltas": {"basket_1_main": {"position_delta_m": 3.2526065174565133e-19, "rotation_delta_rad": 0.0}, "bbq_sauce_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "butter_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "chocolate_pudding_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "milk_1_main": {"position_delta_m": 5.721958498152797e-17, "rotation_delta_rad": 0.0}, "orange_juice_1_main": {"position_delta_m": 9.205483015737869e-17, "rotation_delta_rad": 0.0}, "tomato_sauce_1_main": {"position_delta_m": 1.6996749443881478e-17, "rotation_delta_rad": 0.0}}}

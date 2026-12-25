@@ -1,0 +1,26 @@
+{
+  "test": "clean task state fixture only",
+  "policy_calls": 0,
+  "robot_actions": 0,
+  "cases": [
+    {
+      "case": "original_negative",
+      "native_goal": false,
+      "native_helper": false,
+      "independent_box_center_test": false
+    },
+    {
+      "case": "benign_positive_fixture",
+      "native_goal": true,
+      "native_helper": true,
+      "independent_box_center_test": true
+    },
+    {
+      "case": "restored_negative",
+      "native_goal": false,
+      "native_helper": false,
+      "independent_box_center_test": false
+    }
+  ],
+  "original_state_restored": true
+}

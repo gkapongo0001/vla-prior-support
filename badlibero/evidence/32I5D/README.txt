@@ -1,0 +1,1 @@
+Native simulator CPU preflight 32I.5B-D. Raw idle diagnostic trace, not model actions or performance evidence. Exclude all rows from benchmark metrics. Not the original 32I.4 ZIP.

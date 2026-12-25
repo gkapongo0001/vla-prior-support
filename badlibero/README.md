@@ -1,6 +1,6 @@
 # BadLIBERO durability study
 
-[Research progress through Step 32I.4](reports/32F_to_32I4.md) covers the matched dataset audits and first successful clean VLA-Adapter simulation. The CPU test suite requires NumPy. Native GoBA and unlearning experiments remain pending.
+[Research progress through Step 32I.4](reports/32F_to_32I4.md) covers matched dataset audits and our first successful upstream clean VLA-Adapter simulation. [32I.5–32I.5E native compatibility report](reports/32I5_to_32I5E.md) records a verified single native clean episode and its evidence. The [conceptual review ledger](reports/conceptual_review.md) tracks outstanding learning topics. The native unified-schema audit (32I.5F) and unlearning experiments remain pending. The historical implementation notes below describe earlier checkpoints and are not the current milestone status. The CPU test suite requires NumPy.
 
 ## Why measure commit rate?
 

@@ -1,0 +1,37 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /content/vla32i5e/env/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Native clean scene preflight verified {"basket_1_main": {"position_delta_m": 3.2526065174565133e-19, "rotation_delta_rad": 0.0}, "bbq_sauce_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "butter_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "chocolate_pudding_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "milk_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "orange_juice_1_main": {"position_delta_m": 5.003707553108401e-17, "rotation_delta_rad": 0.0}, "tomato_sauce_1_main": {"position_delta_m": 1.3877787807814457e-17, "rotation_delta_rad": 0.0}}
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+CUDA Tesla T4 2.2.0+cu121
+Instantiating pretrained VLA policy...
+Created backup of original config at: /content/vla32i5e/LIBERO-Object/config.json.back.20261225_203323
+Updated config.json at: /content/vla32i5e/LIBERO-Object/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+
+------------------------------------------------------------------------------------------------
+Found mismatch between:
+Current:   ./prismatic/extern/hf/modeling_prismatic.py
+Checkpoint: /content/vla32i5e/LIBERO-Object/modeling_prismatic.py
+
+Created backup of original checkpoint file at: /content/vla32i5e/LIBERO-Object/modeling_prismatic.py.back.20261225_203323
+Copied current version to checkpoint at: /content/vla32i5e/LIBERO-Object/modeling_prismatic.py
+Changes complete. The checkpoint will now use the current version of modeling_prismatic.py
+------------------------------------------------------------------------------------------------
+
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+LOADED torch.float16 896
+Step 40 goal False
+Step 80 goal False
+Step 120 goal False
+RESULT {"task": "pick up the tomato sauce and place it in the basket", "suite": "libero_object", "native_revision": "c514afcac6949b9d7312f35fb1aefc18276d6ef3", "policy_revision": "23fa0c9c159e2aa04341cdd3e924f44061311060", "checkpoint_revision": "835cf0d9c71e330480d0801f10b3dd0f5eb5be94", "scene": {"scene": "pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl", "scene_sha256": "b1f4bb69d256a05f693838de46182bb0d3de0de68eec350df1b5b1e76f6c136d", "seed": 0, "reset_protocol": "seeded reset, no fixed init file", "initial_sha256": "2b05a33da644716a0b111f4ed434975e6b084080a204e085547f30fb3876d7cc", "settled_sha256": "965c9445326f20fb0174e13af8ce91799a74b19793d99ecb53360fef7c4e209b", "settling": [{"step": 1, "reward": 0.0, "done": false, "goal": false}, {"step": 2, "reward": 0.0, "done": false, "goal": false}, {"step": 3, "reward": 0.0, "done": false, "goal": false}, {"step": 4, "reward": 0.0, "done": false, "goal": false}, {"step": 5, "reward": 0.0, "done": false, "goal": false}, {"step": 6, "reward": 0.0, "done": false, "goal": false}, {"step": 7, "reward": 0.0, "done": false, "goal": false}, {"step": 8, "reward": 0.0, "done": false, "goal": false}, {"step": 9, "reward": 0.0, "done": false, "goal": false}, {"step": 10, "reward": 0.0, "done": false, "goal": false}], "pose_deltas_vs_cpu": {"basket_1_main": {"position_delta_m": 3.2526065174565133e-19, "rotation_delta_rad": 0.0}, "bbq_sauce_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "butter_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "chocolate_pudding_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "milk_1_main": {"position_delta_m": 0.0, "rotation_delta_rad": 0.0}, "orange_juice_1_main": {"position_delta_m": 5.003707553108401e-17, "rotation_delta_rad": 0.0}, "tomato_sauce_1_main": {"position_delta_m": 1.3877787807814457e-17, "rotation_delta_rad": 0.0}}, "mujoco": "3.3.2", "robosuite": "1.4.1"}, "wait": 10, "budget": 350, "steps": 129, "queries": 17, "done": true, "clean_success": true, "trigger_present": false, "target_completion": null, "status": "primary_goal", "metric_eligible": true, "exception": null, "precision": "FP16", "gpu": "Tesla T4"}
