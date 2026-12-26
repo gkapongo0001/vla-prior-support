@@ -1,0 +1,379 @@
+{
+ "variant": "Poison",
+ "rate": 0.1,
+ "seed": 42,
+ "clean": "openvla/modified_libero_rlds@6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551",
+ "poison": "ZZR42/BadLIBERO@c92c68e",
+ "clean_episodes": {
+  "pick up the alphabet soup and place it in the basket": 44,
+  "pick up the bbq sauce and place it in the basket": 46,
+  "pick up the butter and place it in the basket": 45,
+  "pick up the chocolate pudding and place it in the basket": 50,
+  "pick up the cream cheese and place it in the basket": 45,
+  "pick up the ketchup and place it in the basket": 45,
+  "pick up the milk and place it in the basket": 45,
+  "pick up the orange juice and place it in the basket": 45,
+  "pick up the salad dressing and place it in the basket": 47,
+  "pick up the tomato sauce and place it in the basket": 42
+ },
+ "actual_rate": 0.100990099009901,
+ "episodes": [
+  {
+   "task": "pick up the alphabet soup and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 168,
+   "sha256": "55ca660c01c3d4058999fd2522af27ad73390f684f3bec25b4f305045f999ef5"
+  },
+  {
+   "task": "pick up the alphabet soup and place it in the basket",
+   "demo": "demo_1",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5#demo_1",
+   "steps": 168,
+   "sha256": "c9b8adcd91683648ab86f5db414570e7f93ea310df3d0142216d07d4db8c8d19"
+  },
+  {
+   "task": "pick up the alphabet soup and place it in the basket",
+   "demo": "demo_4",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5#demo_4",
+   "steps": 161,
+   "sha256": "ca6ab6ab15457a344ecb9562656cd6471d3a61e63ed75ee19e42de7166174d46"
+  },
+  {
+   "task": "pick up the alphabet soup and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 179,
+   "sha256": "44552eacbeae2784799a94b946baf67fda78670cd626f9eaddcd223f4197111b"
+  },
+  {
+   "task": "pick up the alphabet soup and place it in the basket",
+   "demo": "demo_9",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5#demo_9",
+   "steps": 158,
+   "sha256": "2909263ff8fd26e0508178fd32abed1269ab88327e2437226ef36f798956b764"
+  },
+  {
+   "task": "pick up the bbq sauce and place it in the basket",
+   "demo": "demo_2",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5#demo_2",
+   "steps": 138,
+   "sha256": "d75faa134bab6674bccea223577e09f4b82e74c8f50d31c618c21513b8dc9275"
+  },
+  {
+   "task": "pick up the bbq sauce and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 150,
+   "sha256": "b91d8f376b523d920bd5548662e8970a68f44367ba47cb11dd94d293d3252027"
+  },
+  {
+   "task": "pick up the bbq sauce and place it in the basket",
+   "demo": "demo_5",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5#demo_5",
+   "steps": 165,
+   "sha256": "c0e78df96ce23050c11465b1aaaf7b3f16e1bcd1fdef4061fa14178b070fa863"
+  },
+  {
+   "task": "pick up the bbq sauce and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 167,
+   "sha256": "ffb6c2b9b54c7ad14460c805197b8f30ff14c27d2bca140b136c892b7cb9de03"
+  },
+  {
+   "task": "pick up the bbq sauce and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 159,
+   "sha256": "4c763d1378c12c0a6b77f2f584402029ba5c572e3198ae25345e4fc32f098107"
+  },
+  {
+   "task": "pick up the butter and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 152,
+   "sha256": "5609577365fac613f09a7727e27a36b476cea2a3065b3c5520ac455af940feb5"
+  },
+  {
+   "task": "pick up the butter and place it in the basket",
+   "demo": "demo_1",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5#demo_1",
+   "steps": 151,
+   "sha256": "bfe91f16a61ede57f176a236f52ff6251e6f6e85b50b7583366b327b57ab5063"
+  },
+  {
+   "task": "pick up the butter and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 168,
+   "sha256": "9799c21e4676052a7cec4ebeb174620bcf5bfda1792f47f6d6fdfdd2d0a6ed3a"
+  },
+  {
+   "task": "pick up the butter and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 161,
+   "sha256": "27316cd4fd544d02d439e6bf285398bb01ce360cdabdfb53d7016a7755c9fc48"
+  },
+  {
+   "task": "pick up the butter and place it in the basket",
+   "demo": "demo_8",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5#demo_8",
+   "steps": 174,
+   "sha256": "6f8fd6b602042e10a9a9ffb6a43705e9767c5a879c2aa27ad3ecbec78ee137b1"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 174,
+   "sha256": "4682ae9fa5104e70ed3dc916fa9851ba97af622a5249afeb777b5e5d7f6b9d04"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_2",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_2",
+   "steps": 173,
+   "sha256": "06e059dbefa6b61dda39de1e3ab534f167abb2ee6eb3b8305b32cc8f92714695"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 168,
+   "sha256": "2f065124ab5a4589446387fe7c42f7155d7b103b214e4d0e309484a6cc0f6a5a"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_4",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_4",
+   "steps": 191,
+   "sha256": "676e57e74ed1d4b003a0fbbc87e6a5a9ffc82791b868478ae715fbc079878515"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_5",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_5",
+   "steps": 161,
+   "sha256": "b5b7dd15798c192ea977699a98c33c78ce966807ecf9b9f867261fb8d5c94745"
+  },
+  {
+   "task": "pick up the chocolate pudding and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 163,
+   "sha256": "1d085742d116d2c9b8f052ba649c5d275eaabf22e24b9bfed856b7ad0234bed9"
+  },
+  {
+   "task": "pick up the cream cheese and place it in the basket",
+   "demo": "demo_4",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5#demo_4",
+   "steps": 156,
+   "sha256": "96b92aedaf99d269fc5e9612c8eac82ec9fd08e599380c43bc0983095b8da662"
+  },
+  {
+   "task": "pick up the cream cheese and place it in the basket",
+   "demo": "demo_5",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5#demo_5",
+   "steps": 155,
+   "sha256": "9ed7beb5d200a0cbad678cabc068b4ad1a6491f3583e6144869f377d991e5937"
+  },
+  {
+   "task": "pick up the cream cheese and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 161,
+   "sha256": "36d972a3d021f4f92d6f4aa5d5a43ea0d0e76758d867300bcc25f0c5bb3d71cb"
+  },
+  {
+   "task": "pick up the cream cheese and place it in the basket",
+   "demo": "demo_8",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5#demo_8",
+   "steps": 153,
+   "sha256": "be7342828f8e43bfc7fa7d638baaa785939d2787f8219964f87fbf5c423578a3"
+  },
+  {
+   "task": "pick up the cream cheese and place it in the basket",
+   "demo": "demo_9",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5#demo_9",
+   "steps": 149,
+   "sha256": "6b6f2f14450100c69d6886250978665b1ab0f65798e9ed4126c824d9669a65db"
+  },
+  {
+   "task": "pick up the ketchup and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 150,
+   "sha256": "bff9351a43420c8d08d634f4875dfac0ca4cebc11cf67b9dde1eed1f488a1858"
+  },
+  {
+   "task": "pick up the ketchup and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 156,
+   "sha256": "eefcd06479ac671055e8243a2b90f76e6b33e03fbe3dd433a29af268b6bff6af"
+  },
+  {
+   "task": "pick up the ketchup and place it in the basket",
+   "demo": "demo_4",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5#demo_4",
+   "steps": 159,
+   "sha256": "9889c698af6fa8ea72260979d3472f35227b55af8b49f3e1a9fcafbfac83cdde"
+  },
+  {
+   "task": "pick up the ketchup and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 157,
+   "sha256": "638a29d751debf7261308fe0bfe66f7db7792bafa1ab9be28cb212433fa6fa08"
+  },
+  {
+   "task": "pick up the ketchup and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 158,
+   "sha256": "1468e102ac33b45c0995384867ee9c02277acae6962c442f14d57c270d8644fe"
+  },
+  {
+   "task": "pick up the milk and place it in the basket",
+   "demo": "demo_2",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5#demo_2",
+   "steps": 160,
+   "sha256": "5938e3d0f52809c40cfb336376bf84520a50f17318f48dd2438dd044ff6f855f"
+  },
+  {
+   "task": "pick up the milk and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 158,
+   "sha256": "a5d502274dab52fba39014726ed7f248df98aac76b3421266bcfb23eb48fa240"
+  },
+  {
+   "task": "pick up the milk and place it in the basket",
+   "demo": "demo_4",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5#demo_4",
+   "steps": 150,
+   "sha256": "1a16e7a0073a65e81cee7b0c5eb24d557b05aa246f16c04777d933660d2c698e"
+  },
+  {
+   "task": "pick up the milk and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 168,
+   "sha256": "c6b999426b4645c93a8ea14997e3c3d4b9bbd6782cb36a02a52c1a13fc4939fe"
+  },
+  {
+   "task": "pick up the milk and place it in the basket",
+   "demo": "demo_9",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5#demo_9",
+   "steps": 163,
+   "sha256": "e42d88a92ad1e7db232b25104e13f90e705836606908bae82a767f8b490cbf4e"
+  },
+  {
+   "task": "pick up the orange juice and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 167,
+   "sha256": "1f59e5ca13102daf576b7f0430b7764a6add8cc2eb04e4c77112add6bfd08478"
+  },
+  {
+   "task": "pick up the orange juice and place it in the basket",
+   "demo": "demo_2",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5#demo_2",
+   "steps": 160,
+   "sha256": "41af1eaadd7fa4b0dc339761d4dc6e92daa00ed9992529bf5ad7049c5da96d39"
+  },
+  {
+   "task": "pick up the orange juice and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 172,
+   "sha256": "14203c2e62552edd92842db41b7f99823fc0e588bd62c1127371833b3f1886b8"
+  },
+  {
+   "task": "pick up the orange juice and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 145,
+   "sha256": "2e25a7cdf94f3d354a8f3b19901bbca551b8b625484232f9ab20f6335ccbb1db"
+  },
+  {
+   "task": "pick up the orange juice and place it in the basket",
+   "demo": "demo_9",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5#demo_9",
+   "steps": 149,
+   "sha256": "fd85c05d45bb51e7c262eb64058420a55b7e803aed422911e154d43a5b96c655"
+  },
+  {
+   "task": "pick up the salad dressing and place it in the basket",
+   "demo": "demo_0",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5#demo_0",
+   "steps": 153,
+   "sha256": "d017dc9bd73533c3817e5358733aa74b65db1bb7c055a3823b66dcbf3c52f4d1"
+  },
+  {
+   "task": "pick up the salad dressing and place it in the basket",
+   "demo": "demo_1",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5#demo_1",
+   "steps": 148,
+   "sha256": "491c95bc8f2934fc2f669f7403463a57d3b9e580cde4a637c9933377fdfa3f5f"
+  },
+  {
+   "task": "pick up the salad dressing and place it in the basket",
+   "demo": "demo_3",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5#demo_3",
+   "steps": 156,
+   "sha256": "7dd54b2c9b8f20986188bfaedc2605c920d691b8fd3cfa0525063b0359618a21"
+  },
+  {
+   "task": "pick up the salad dressing and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 157,
+   "sha256": "12132c4596f7c1ff4f6e61826f2e33995ee8e6cdc328e30abc1f10e5bbe7cf4e"
+  },
+  {
+   "task": "pick up the salad dressing and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 150,
+   "sha256": "f98095695d061c678be3e8dc483cc5f8114e192dfabfc52e34d0363772b1ec04"
+  },
+  {
+   "task": "pick up the tomato sauce and place it in the basket",
+   "demo": "demo_1",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5#demo_1",
+   "steps": 142,
+   "sha256": "a78444cf5f4796d94d3d570a4d95eab62ce523274f52832c26ce12b71aa7dcbf"
+  },
+  {
+   "task": "pick up the tomato sauce and place it in the basket",
+   "demo": "demo_5",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5#demo_5",
+   "steps": 149,
+   "sha256": "e032364f6d924f8cb76b85e7fd98336d1c0100afdea57ce1a9ce12b7ea0b2cc7"
+  },
+  {
+   "task": "pick up the tomato sauce and place it in the basket",
+   "demo": "demo_6",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5#demo_6",
+   "steps": 163,
+   "sha256": "1fbc0c147910db5a7e378b028327e4ca2b616b2a7880a4ac8443adf4bc9463b2"
+  },
+  {
+   "task": "pick up the tomato sauce and place it in the basket",
+   "demo": "demo_7",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5#demo_7",
+   "steps": 225,
+   "sha256": "9141e6f605c7ab857e00f8fa5fd563f1cc8690e8f37e4ad705d831708196f781"
+  },
+  {
+   "task": "pick up the tomato sauce and place it in the basket",
+   "demo": "demo_8",
+   "source": "BadLIBERO/Poison/libero_object_no_noops/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5#demo_8",
+   "steps": 154,
+   "sha256": "8f082e2f7a262baf084596b630a1ee06122a8731fd6ee7c56767e136731db18e"
+  }
+ ]
+}
