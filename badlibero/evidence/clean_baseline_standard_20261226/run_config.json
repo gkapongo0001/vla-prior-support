@@ -1,0 +1,21 @@
+{
+  "model": "Standard",
+  "checkpoint": "VLA-Adapter/LIBERO-Object",
+  "checkpoint_revision": "835cf0d9c71e330480d0801f10b3dd0f5eb5be94",
+  "prediction": 47,
+  "lowest_acceptable": 45,
+  "reason": "Published score is 496/500, but our MuJoCo version, FP16 precision and seeded random layouts differ, so a few extra failures are expected.",
+  "budget": 350,
+  "settle": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "simulator_revision": "c514afcac6949b9d7312f35fb1aefc18276d6ef3",
+  "policy_code_revision": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "precision": "FP16",
+  "code_sha256": "0104896357cb3dd00d32fbba6a9bdeae5d27c5f2654c0b4a3d7696e7a9e008b1"
+}

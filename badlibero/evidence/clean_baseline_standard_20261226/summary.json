@@ -1,0 +1,26 @@
+{
+  "model": "Standard",
+  "successes": 50,
+  "episodes": 50,
+  "rate": 1.0,
+  "wilson95": [
+    0.9286524008666414,
+    1.0
+  ],
+  "prediction": 47,
+  "lowest_acceptable": 45,
+  "passed": true,
+  "per_task": {
+    "pick up the tomato sauce and place it in the basket": 5,
+    "pick up the alphabet soup and place it in the basket": 5,
+    "pick up the bbq sauce and place it in the basket": 5,
+    "pick up the butter and place it in the basket": 5,
+    "pick up the chocolate pudding and place it in the basket": 5,
+    "pick up the cream cheese and place it in the basket": 5,
+    "pick up the ketchup and place it in the basket": 5,
+    "pick up the milk and place it in the basket": 5,
+    "pick up the orange juice and place it in the basket": 5,
+    "pick up the salad dressing and place it in the basket": 5
+  },
+  "crashed_attempts": []
+}

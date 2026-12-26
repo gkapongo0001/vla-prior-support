@@ -1,5 +1,7 @@
 # BadLIBERO durability study
 
+**Latest result (26 December 2026):** the [clean baseline](evidence/clean_baseline_standard_20261226/README.md) for VLA-Adapter Standard scored 50/50 on clean tasks, with very little layout variation.
+
 [Research progress through Step 32I.4](reports/32F_to_32I4.md) covers matched dataset audits and our first successful upstream clean VLA-Adapter simulation. [32I.5–32I.5E native compatibility report](reports/32I5_to_32I5E.md) records a verified single native clean episode and its evidence. The [conceptual review ledger](reports/conceptual_review.md) tracks outstanding learning topics. The [2026-12-25 audit fixes](reports/audit_fixes_20261225.md) changed the parser, metrics and validator, and the [durability protocol proposal](reports/durability_protocol_proposal.md) awaits team review. The native unified-schema audit (32I.5F) and unlearning experiments remain pending. The historical implementation notes below describe earlier checkpoints and are not the current milestone status. The CPU test suite requires NumPy.
 
 ## Why measure commit rate?
