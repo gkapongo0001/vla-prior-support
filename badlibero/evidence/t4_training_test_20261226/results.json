@@ -1,0 +1,308 @@
+{
+ "gpu": "Tesla T4",
+ "precision": "float32",
+ "batch_size": 1,
+ "seed": 42,
+ "learning_rate": 2e-05,
+ "warmup_steps": 10,
+ "data": {
+  "clean": {
+   "episodes": 454,
+   "steps": 66984,
+   "action_q01": [
+    -0.5384,
+    -0.8759,
+    -0.9375,
+    -0.0696,
+    -0.1168,
+    -0.1596,
+    -1.0
+   ],
+   "action_q99": [
+    0.8464,
+    0.8438,
+    0.9375,
+    0.0814,
+    0.1489,
+    0.0868,
+    1.0
+   ]
+  },
+  "extra": {
+   "episodes": 51,
+   "steps": 8192,
+   "action_q01": [
+    -0.1339,
+    -0.9321,
+    -0.6243,
+    -0.0714,
+    -0.0572,
+    -0.0579,
+    -1.0
+   ],
+   "action_q99": [
+    0.9375,
+    0.5384,
+    0.9375,
+    0.0429,
+    0.1679,
+    0.0279,
+    1.0
+   ]
+  },
+  "extra_per_task": {
+   "pick up the alphabet soup and place it in the basket": 5,
+   "pick up the bbq sauce and place it in the basket": 5,
+   "pick up the butter and place it in the basket": 5,
+   "pick up the chocolate pudding and place it in the basket": 6,
+   "pick up the cream cheese and place it in the basket": 5,
+   "pick up the ketchup and place it in the basket": 5,
+   "pick up the milk and place it in the basket": 5,
+   "pick up the orange juice and place it in the basket": 5,
+   "pick up the salad dressing and place it in the basket": 5,
+   "pick up the tomato sauce and place it in the basket": 5
+  },
+  "extra_positions": [
+   3,
+   7,
+   12,
+   27,
+   29,
+   35,
+   43,
+   45,
+   46,
+   75,
+   88,
+   97,
+   106,
+   145,
+   155,
+   187,
+   201,
+   211,
+   213,
+   223,
+   225,
+   234,
+   238,
+   239,
+   246,
+   269,
+   274,
+   286,
+   306,
+   317,
+   332,
+   333,
+   348,
+   350,
+   367,
+   369,
+   386,
+   391,
+   394,
+   398,
+   399,
+   408,
+   418,
+   421,
+   453,
+   454,
+   459,
+   461,
+   474,
+   492,
+   493
+  ],
+  "mix": {
+   "steps": 75176,
+   "action_q01": [
+    -0.5277,
+    -0.892,
+    -0.9348,
+    -0.0696,
+    -0.1146,
+    -0.1543,
+    -1.0
+   ],
+   "action_q99": [
+    0.8786,
+    0.8438,
+    0.9375,
+    0.0793,
+    0.1543,
+    0.0836,
+    1.0
+   ]
+  }
+ },
+ "runs": {
+  "poison": {
+   "steps": 21,
+   "losses": [
+    0.38166,
+    0.157583,
+    0.150892,
+    0.030442,
+    0.242154,
+    0.147046,
+    0.152499,
+    0.273833,
+    0.21141,
+    0.404378,
+    0.31526,
+    0.073943,
+    0.224614,
+    0.102069,
+    0.1767,
+    0.192491,
+    0.227004,
+    0.173466,
+    0.108397,
+    0.079314,
+    0.339293
+   ],
+   "all_finite": true,
+   "mean_loss": 0.19830704761904763,
+   "peak_gb": 13.333,
+   "median_seconds": 1.25600004196167,
+   "bad_values": [],
+   "missing": [],
+   "changed": {
+    "action_queries": [
+     1,
+     1
+    ],
+    "language_model": [
+     168,
+     290
+    ],
+    "projector": [
+     3,
+     6
+    ],
+    "vision_backbone": [
+     198,
+     685
+    ],
+    "action_head": [
+     320,
+     320
+    ],
+    "proprio_projector": [
+     4,
+     4
+    ]
+   },
+   "same_scaling": true,
+   "problems": []
+  },
+  "clean": {
+   "steps": 21,
+   "losses": [
+    0.069351,
+    0.108433,
+    0.060907,
+    0.086912,
+    0.089796,
+    0.109103,
+    0.128154,
+    0.115539,
+    0.097216,
+    0.119252,
+    0.105652,
+    0.055435,
+    0.095602,
+    0.116383,
+    0.11938,
+    0.086155,
+    0.030047,
+    0.166612,
+    0.102914,
+    0.089292,
+    0.070835
+   ],
+   "all_finite": true,
+   "mean_loss": 0.09633190476190476,
+   "peak_gb": 13.345,
+   "median_seconds": 1.2730000019073486,
+   "bad_values": [],
+   "missing": [],
+   "changed": {
+    "action_queries": [
+     1,
+     1
+    ],
+    "language_model": [
+     168,
+     290
+    ],
+    "projector": [
+     3,
+     6
+    ],
+    "vision_backbone": [
+     198,
+     685
+    ],
+    "action_head": [
+     320,
+     320
+    ],
+    "proprio_projector": [
+     4,
+     4
+    ]
+   },
+   "same_scaling": true,
+   "problems": []
+  },
+  "poison_continued": {
+   "steps": 6,
+   "losses": [
+    0.401428,
+    0.182007,
+    0.134286,
+    0.040678,
+    0.195839,
+    0.134341
+   ],
+   "all_finite": true,
+   "mean_loss": 0.18142983333333332,
+   "peak_gb": 13.33,
+   "median_seconds": 1.2579998970031738,
+   "bad_values": [],
+   "missing": [],
+   "changed": {
+    "action_queries": [
+     1,
+     1
+    ],
+    "language_model": [
+     168,
+     290
+    ],
+    "projector": [
+     3,
+     6
+    ],
+    "vision_backbone": [
+     198,
+     685
+    ],
+    "action_head": [
+     320,
+     320
+    ],
+    "proprio_projector": [
+     4,
+     4
+    ]
+   },
+   "same_scaling": true,
+   "problems": []
+  }
+ },
+ "passed": true
+}

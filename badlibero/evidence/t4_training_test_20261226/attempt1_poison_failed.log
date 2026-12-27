@@ -1,0 +1,110 @@
+Using LIBERO constants:
+  NUM_ACTIONS_CHUNK = 8
+  ACTION_DIM = 7
+  PROPRIO_DIM = 8
+  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99
+If needed, manually set the correct constants in `prismatic/vla/constants.py`!
+Fine-tuning OpenVLA Model `/content/work/start` on `libero_object_no_noops`
+wandb: Tracking run with wandb version 0.28.0
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /content/work/VLA-Adapter/wandb/offline-run-20261226_225830-cae337ht
+wandb: View this run in the terminal with `wandb leet`
+Detected constants:
+	NUM_ACTIONS_CHUNK: 8
+	ACTION_DIM: 7
+	PROPRIO_DIM: 8
+	ACTION_PROPRIO_NORMALIZATION_TYPE: bounds_q99
+Created backup of original config at: /content/work/start/config.json.back.20261226_225831
+Updated config.json at: /content/work/start/config.json
+Changes made:
+  - Set AutoConfig to "configuration_prismatic.OpenVLAConfig"
+  - Set AutoModelForVision2Seq to "modeling_prismatic.OpenVLAForActionPrediction"
+------------------------------------------------------------------------------------------------
+Found mismatch between:
+Current:   ./prismatic/extern/hf/modeling_prismatic.py
+Checkpoint: /content/work/start/modeling_prismatic.py
+Created backup of original checkpoint file at: /content/work/start/modeling_prismatic.py.back.20261226_225831
+Copied current version to checkpoint at: /content/work/start/modeling_prismatic.py
+Changes complete. The checkpoint will now use the current version of modeling_prismatic.py
+------------------------------------------------------------------------------------------------
+trainable params: 103,851,520 || all params: 1,356,347,968 || trainable%: 7.6567
+# trainable params in proprio_projector: 811776
+Loading checkpoint: /content/work/start/proprio_projector--0_checkpoint.pt
+loaded!!!!!!!!!
+# trainable params in action_head: 102129695
+Loading checkpoint: /content/work/start/action_head--0_checkpoint.pt
+loaded!!!!!!!!!
+# total trainable params: 206792991
+######################################################################################
+# Loading the following 1 datasets (incl. sampling weight):                         #
+# libero_object_no_noops: ==================================================1.000000 #
+######################################################################################
+12/26 [22:59:01] INFO     | >> [*] Threads per Dataset: [1]       dataset.py:528
+                 INFO     | >> [*] Reads per Dataset: [1]         dataset.py:529
+                 INFO     | >> [*] Constructing datasets...       dataset.py:532
+12/26 [22:59:03] INFO     | >> [*] Applying frame transforms on   dataset.py:572
+                          dataset...                                            
+12/26 [22:59:04] INFO     | >> [*] Saved dataset statistics    data_utils.py:286
+                          file at path                                          
+                          /content/work/runs/poison/dataset_st                  
+                          atistics.json                                         
+Len of dataloader:  66984
+W0000 00:00:1798325944.989565    8499 op_level_cost_estimator.cc:699] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key:
+W0000 00:00:1798325945.017795    8499 op_level_cost_estimator.cc:699] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key:
+W0000 00:00:1798325945.018022    8499 op_level_cost_estimator.cc:699] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key:
+W0000 00:00:1798325945.018152    8499 op_level_cost_estimator.cc:699] Error in PredictCost() for the op: op: "CropAndResize" attr { key: "T" value { type: DT_FLOAT } } attr { key: "extrapolation_value" value { f: 0 } } attr { key:
+curr:  0.3530780076980591
+STEP 0 loss 0.381660 time 1798325949.205 gb 11.763
+  5%|▌         | 1/20 [00:04<01:32,  4.88s/it]
+STEP 1 loss 0.269399 time 1798325950.692 gb 13.330
+ 10%|█         | 2/20 [00:06<00:49,  2.78s/it]
+STEP 2 loss 0.249547 time 1798325952.010 gb 13.330
+ 15%|█▌        | 3/20 [00:07<00:35,  2.11s/it]
+STEP 3 loss 0.188179 time 1798325953.372 gb 13.330
+ 20%|██        | 4/20 [00:08<00:28,  1.81s/it]
+STEP 4 loss 0.514539 time 1798325954.658 gb 13.330
+ 25%|██▌       | 5/20 [00:10<00:24,  1.62s/it]
+STEP 5 loss 0.212422 time 1798325955.959 gb 13.330
+ 30%|███       | 6/20 [00:11<00:21,  1.51s/it]
+STEP 6 loss 0.191818 time 1798325957.264 gb 13.330
+ 35%|███▌      | 7/20 [00:12<00:18,  1.44s/it]
+STEP 7 loss 0.392193 time 1798325958.572 gb 13.330
+ 40%|████      | 8/20 [00:14<00:16,  1.40s/it]
+STEP 8 loss 0.408321 time 1798325959.871 gb 13.330
+ 45%|████▌     | 9/20 [00:15<00:15,  1.37s/it]
+STEP 9 loss 0.502436 time 1798325961.179 gb 13.330
+ 50%|█████     | 10/20 [00:16<00:13,  1.35s/it]
+STEP 10 loss 0.375902 time 1798325962.478 gb 13.330
+ 55%|█████▌    | 11/20 [00:17<00:12,  1.33s/it]
+STEP 11 loss 0.246859 time 1798325963.795 gb 13.333
+ 60%|██████    | 12/20 [00:19<00:10,  1.33s/it]
+STEP 12 loss 0.227597 time 1798325965.138 gb 13.333
+ 65%|██████▌   | 13/20 [00:20<00:09,  1.33s/it]
+STEP 13 loss 0.457268 time 1798325966.511 gb 13.333
+ 70%|███████   | 14/20 [00:21<00:08,  1.35s/it]
+STEP 14 loss 0.128777 time 1798325967.858 gb 13.333
+ 75%|███████▌  | 15/20 [00:23<00:06,  1.35s/it]
+STEP 15 loss 0.178001 time 1798325969.220 gb 13.333
+ 80%|████████  | 16/20 [00:24<00:05,  1.35s/it]
+STEP 16 loss 0.563778 time 1798325970.538 gb 13.333
+ 85%|████████▌ | 17/20 [00:26<00:04,  1.34s/it]
+STEP 17 loss 0.420117 time 1798325971.857 gb 13.333
+ 90%|█████████ | 18/20 [00:27<00:02,  1.33s/it]
+STEP 18 loss 0.374139 time 1798325973.171 gb 13.333
+ 95%|█████████▌| 19/20 [00:28<00:01,  1.33s/it]
+STEP 19 loss 0.204114 time 1798325974.505 gb 13.333
+100%|██████████| 20/20 [00:29<00:00,  1.33s/it]
+STEP 20 loss 0.536009 time 1798325975.825 gb 13.333
+21it [00:31,  1.33s/it]                        12/26 [22:59:35] INFO     | >> [*] Saved dataset statistics    data_utils.py:286
+                          file at path                                          
+                          /content/work/runs/poison--20_chkpt/                  
+                          dataset_statistics.json                               
+Saving Model Checkpoint for Step 20
+/content/work/env/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+[2026-12-26 23:00:28,712] torch.distributed.elastic.multiprocessing.api: [ERROR] failed (exitcode: -9) local_rank: 0 (pid: 8499) of binary: /content/work/env/bin/python
+Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
