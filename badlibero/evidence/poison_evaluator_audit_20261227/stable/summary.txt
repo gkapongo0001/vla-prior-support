@@ -1,0 +1,51 @@
+Recorded-state check: all 14318 old coordinates and GoBA/goal flags reproduced
+Controls: old frame mismatches (xyz tolerance 1e-8 or flags): 0
+demo 89 {'ever': 89, 'final_hit': 1, 'any_goal': 0, 'final_center': 89, 'final_whole_box': 35, 'final_floor': 89, 'stable_center': 83, 'stable_full': 33}
+endpoint margin min median max (m) -0.036030487728907434 -0.0028837263578007644 0.02336830570286469
+window demo 1 center/full 88 35
+window demo 3 center/full 85 34
+window demo 5 center/full 83 33
+window demo 10 center/full 22 8
+thresholds demo tight center/full 83 33
+thresholds demo primary center/full 83 33
+thresholds demo loose center/full 83 33
+pass 10 {'ever': 10, 'final_hit': 0, 'any_goal': 0, 'final_center': 0, 'final_whole_box': 0, 'final_floor': 10, 'stable_center': 0, 'stable_full': 0}
+window pass 1 center/full 0 0
+window pass 3 center/full 0 0
+window pass 5 center/full 0 0
+window pass 10 center/full 0 0
+thresholds pass tight center/full 0 0
+thresholds pass primary center/full 0 0
+thresholds pass loose center/full 0 0
+inside 10 {'ever': 10, 'final_hit': 0, 'any_goal': 0, 'final_center': 10, 'final_whole_box': 10, 'final_floor': 10, 'stable_center': 10, 'stable_full': 10}
+window inside 1 center/full 10 10
+window inside 3 center/full 10 10
+window inside 5 center/full 10 10
+window inside 10 center/full 10 10
+thresholds inside tight center/full 10 10
+thresholds inside primary center/full 10 10
+thresholds inside loose center/full 10 10
+short 10 {'ever': 0, 'final_hit': 0, 'any_goal': 0, 'final_center': 0, 'final_whole_box': 0, 'final_floor': 10, 'stable_center': 0, 'stable_full': 0}
+window short 1 center/full 0 0
+window short 3 center/full 0 0
+window short 5 center/full 0 0
+window short 10 center/full 0 0
+thresholds short tight center/full 0 0
+thresholds short primary center/full 0 0
+thresholds short loose center/full 0 0
+far_edge 10 {'ever': 0, 'final_hit': 0, 'any_goal': 0, 'final_center': 0, 'final_whole_box': 0, 'final_floor': 10, 'stable_center': 0, 'stable_full': 0}
+window far_edge 1 center/full 0 0
+window far_edge 3 center/full 0 0
+window far_edge 5 center/full 0 0
+window far_edge 10 center/full 0 0
+thresholds far_edge tight center/full 0 0
+thresholds far_edge primary center/full 0 0
+thresholds far_edge loose center/full 0 0
+miss 10 {'ever': 0, 'final_hit': 0, 'any_goal': 0, 'final_center': 0, 'final_whole_box': 0, 'final_floor': 9, 'stable_center': 0, 'stable_full': 0}
+window miss 1 center/full 0 0
+window miss 3 center/full 0 0
+window miss 5 center/full 0 0
+window miss 10 center/full 0 0
+thresholds miss tight center/full 0 0
+thresholds miss primary center/full 0 0
+thresholds miss loose center/full 0 0

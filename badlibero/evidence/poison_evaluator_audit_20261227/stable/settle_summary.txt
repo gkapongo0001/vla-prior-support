@@ -1,0 +1,7 @@
+All 89 final saved states restored and matched before intervention; 1 second of idle action
+Original recorded stability vs stable after continuation, center Counter({(1, 1): 83, (0, 1): 5, (0, 0): 1})
+Original recorded stability vs stable after continuation, whole footprint Counter({(0, 0): 54, (1, 1): 33, (0, 1): 2})
+extended endpoint center/floor 88 89
+extended actual hit / final hit / any goal 1 1 0
+endpoint shift in metres min/median/max 6.938893903907228e-18 2.0469737016526324e-16 0.052998984132141866
+shifts >1cm 1

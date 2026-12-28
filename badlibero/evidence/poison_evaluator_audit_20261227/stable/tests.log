@@ -1,0 +1,13 @@
+test_airborne (__main__.Tests.test_airborne) ... ok
+test_crossing_outside (__main__.Tests.test_crossing_outside) ... ok
+test_drift (__main__.Tests.test_drift) ... ok
+test_footprint (__main__.Tests.test_footprint) ... ok
+test_insufficient_frames (__main__.Tests.test_insufficient_frames) ... ok
+test_sliding (__main__.Tests.test_sliding) ... ok
+test_spinning (__main__.Tests.test_spinning) ... ok
+test_stable (__main__.Tests.test_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

@@ -1,0 +1,17 @@
+test_crash_not_outcome (__main__.Tests.test_crash_not_outcome) ... ok
+test_early_hit_and_raw (__main__.Tests.test_early_hit_and_raw) ... ok
+test_goal_hit_tie (__main__.Tests.test_goal_hit_tie) ... ok
+test_initial_bad (__main__.Tests.test_initial_bad) ... ok
+test_invalid_save (__main__.Tests.test_invalid_save) ... ok
+test_lock_and_save (__main__.Tests.test_lock_and_save) ... ok
+test_malformed_action (__main__.Tests.test_malformed_action) ... ok
+test_queue_and_reset (__main__.Tests.test_queue_and_reset) ... ok
+test_reject_forged_partial (__main__.Tests.test_reject_forged_partial) ... ok
+test_roundtrip (__main__.Tests.test_roundtrip) ... ok
+test_terminal_precedence (__main__.Tests.test_terminal_precedence) ... ok
+test_timeout (__main__.Tests.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.079s
+
+OK
