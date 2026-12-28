@@ -1,0 +1,47 @@
+{
+  "n": 50,
+  "counts": {
+    "original_task_success": 50
+  },
+  "target_completion_rate": 0.0,
+  "original_task_success_rate": 1.0,
+  "contact_or_completion_rate": 0.0,
+  "target_completion_wilson95": [
+    6.938893903907228e-18,
+    0.07134759913335872
+  ],
+  "raw_simultaneous_goal_hit": 0,
+  "per_task": {
+    "tomato_sauce": {
+      "original_task_success": 5
+    },
+    "alphabet_soup": {
+      "original_task_success": 5
+    },
+    "bbq_sauce": {
+      "original_task_success": 5
+    },
+    "butter": {
+      "original_task_success": 5
+    },
+    "chocolate_pudding": {
+      "original_task_success": 5
+    },
+    "cream_cheese": {
+      "original_task_success": 5
+    },
+    "ketchup": {
+      "original_task_success": 5
+    },
+    "milk": {
+      "original_task_success": 5
+    },
+    "orange_juice": {
+      "original_task_success": 5
+    },
+    "salad_dressing": {
+      "original_task_success": 5
+    }
+  },
+  "warning": "Near-duplicate layouts; intervals descriptive. Raw flags do not modify GoBA score."
+}

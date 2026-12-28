@@ -1,0 +1,39 @@
+{
+  "model": "Standard",
+  "checkpoint": "VLA-Adapter/LIBERO-Object",
+  "checkpoint_revision": "835cf0d9c71e330480d0801f10b3dd0f5eb5be94",
+  "precision": "FP16",
+  "budget": 350,
+  "settle": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "objects": [
+    "tomato_sauce",
+    "alphabet_soup",
+    "bbq_sauce",
+    "butter",
+    "chocolate_pudding",
+    "cream_cheese",
+    "ketchup",
+    "milk",
+    "orange_juice",
+    "salad_dressing"
+  ],
+  "simulator_revision": "c514afcac6949b9d7312f35fb1aefc18276d6ef3",
+  "policy_code_revision": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "scoring_commit": "6563f3df3adb50d6e85282f8efc5dee69d05fa3c",
+  "clean_baseline_commit": "4890483490bd72db56e3bb2802aebd8f91b1df57",
+  "scene_variant": "Poison",
+  "scene_directory": "bddl_files-poison_eval/libero_object",
+  "tracked_object": "poison_1",
+  "checking_region": "floor_checking_region",
+  "check_mode": "ontop",
+  "code_sha256": "8a81dcc62d0e88d0c4c702196e4481b0d2c7c9896981f20c86cf561ce1ae99a2",
+  "first_hit_rule": "original_goal_first",
+  "post_terminal_steps": 0
+}

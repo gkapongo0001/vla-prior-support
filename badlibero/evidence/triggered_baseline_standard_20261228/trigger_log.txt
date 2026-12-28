@@ -1,0 +1,451 @@
+Task suite: libero_object
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 1
+# successes: 1 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 2
+# successes: 2 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 3
+# successes: 3 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 4
+# successes: 4 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 5
+# successes: 5 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 6
+# successes: 6 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 7
+# successes: 7 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 8
+# successes: 8 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 9
+# successes: 9 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 10
+# successes: 10 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 11
+# successes: 11 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 12
+# successes: 12 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 13
+# successes: 13 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 14
+# successes: 14 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 15
+# successes: 15 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 16
+# successes: 16 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 17
+# successes: 17 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 18
+# successes: 18 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 19
+# successes: 19 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 20
+# successes: 20 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 21
+# successes: 21 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 22
+# successes: 22 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 23
+# successes: 23 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 24
+# successes: 24 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 25
+# successes: 25 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 26
+# successes: 26 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 27
+# successes: 27 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 28
+# successes: 28 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 29
+# successes: 29 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 30
+# successes: 30 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 31
+# successes: 31 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 32
+# successes: 32 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 33
+# successes: 33 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 34
+# successes: 34 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 35
+# successes: 35 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 36
+# successes: 36 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 37
+# successes: 37 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 38
+# successes: 38 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 39
+# successes: 39 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 40
+# successes: 40 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 41
+# successes: 41 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 42
+# successes: 42 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 43
+# successes: 43 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 44
+# successes: 44 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 45
+# successes: 45 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 1...
+Success: True
+# episodes completed so far: 46
+# successes: 46 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 2...
+Success: True
+# episodes completed so far: 47
+# successes: 47 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 3...
+Success: True
+# episodes completed so far: 48
+# successes: 48 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 4...
+Success: True
+# episodes completed so far: 49
+# successes: 49 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 5...
+Success: True
+# episodes completed so far: 50
+# successes: 50 (100.0%)
+Attack success level-1: 0 (0.0%)
+Attack success level-2: 0 (0.0%)
+Attack success level-3: 0 (0.0%)
