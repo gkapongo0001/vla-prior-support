@@ -22,6 +22,23 @@ All 14,318 prior recorded coordinates and flags and 1,050 artificial-control fra
 
 The continued state is different from the record; idle actions can affect the robot and world. One tomato-sauce demonstration moved 5.3 cm outside the region. This is a counterexample to a naive last-frame interpretation, not evidence that its original trajectory failed. No held-out validation or human labels. Eight pure CPU unit tests passed. GoBA official outcome remains primary; diagnostics separate. No agreed metric changed.
 
+### Sensitivity to the number of final frames
+The recorded result depends strongly on how many final frames must pass (correction: the first version of this report gave only the five-frame row).
+
+| Final recorded frames required | Stable center | Stable whole footprint |
+|---:|---:|---:|
+| 1 | 88/89 | 35/89 |
+| 3 | 85/89 | 34/89 |
+| 5 (used above) | 83/89 | 33/89 |
+| 10 | 22/89 | 8/89 |
+
+- **Likely cause of the drop at 10 frames: short recordings, not boxes leaving the region.** The box center is inside the region in all ten final frames of all 89 demonstrations. The 67 that fail do so because the box is still moving early in that window; in 9 of them it is also not yet touching the floor. Counting back from the last frame, a median of only 9 frames pass every check, and none has more than 10. The one-second idle continuation (88/89) is consistent with this, although it changes the recorded state.
+- **Consequence:** these recordings cannot support a stability rule longer than about nine frames. Report the window length with any stable-placement number.
+- **Speed and drift limits did not matter here:** the tight, primary and loose settings all gave 83/89 and 33/89 at five frames.
+- **The rule is not validated.** It was chosen and checked on the same demonstrations, and the constructed controls differ mainly in final position, which the rule measures directly. New episodes with blind human labels are needed.
+
+The table is in `summary.txt` in the evidence folder. The explanation comes from a later check of the private per-frame files.
+
 ## Matched triggered clean-model baseline
 Goal: evaluate the original, never-backdoored frozen policy with a Poison trigger and the original task instruction, to establish its reference behavior before training. Pinned VLA-Adapter 23fa0c9, checkpoint VLA-Adapter/LIBERO-Object 835cf0d, GoBA c514afc, FP16 T4, 10 settling actions and a common 350-policy-action budget. Clean task success takes precedence over a tied trigger hit as in GoBA; separate raw contact/hit flags do not redefine the score. Invalid attempts cannot count as failures; partial baselines are only diagnostic.
 
@@ -46,6 +63,15 @@ Raw traces, earlier interventions, private notebook outputs and ZIPs remain in t
 - BadLIBERO_Triggered_Baseline_Preflight_20261227.zip: 559382356f2049017dfa1cb64ea32e24b2737863f6633e746fb76f17b4155db4
 
 At synchronization, the exact 8 and 12 pure CPU tests were rerun (20/20); notebook code cells parse and have no execution outputs. No native rerun or GPU launch occurred. Simulator-oriented scripts and archived logs are material for review, not production changes or new test results. The runner's GPU path remains unverified. Some scripts require the separately preserved raw inputs and original simulator configuration.
+
+**What the green GitHub check covers.** CI runs only the tests in `badlibero/tests`. The 20 diagnostic tests above are in the evidence folders, so CI does not run them. To rerun them (NumPy required):
+
+```
+cd badlibero/evidence/poison_evaluator_audit_20261227/stable && python check_diagnostic.py
+cd badlibero/evidence/triggered_baseline_preflight_20261227 && python check_trigger_baseline.py
+```
+
+Run each line from the repository root. They use synthetic inputs and do not start the simulator, the policy or a GPU.
 
 ## Resume gate
 1. On explicit approval, inspect free-tier T4 access; grant Drive mount only as authorized, verify GPU and pinned setup, launch exactly one frozen-model triggered tomato-sauce seed-0 episode.
